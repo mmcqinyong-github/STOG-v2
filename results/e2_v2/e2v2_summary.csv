@@ -1,0 +1,2 @@
+spearman_kratio_vs_benefit_m52,pvalue_m52,spearman_kratio_vs_benefit_delta,pvalue_delta,spearman_alpha_vs_benefit_delta,pvalue_alpha_delta,kratio_alpha0.5_mean,kratio_alpha2.0_mean,mannwhitney_alpha2.0_gt_0.5_p,preregistered_threshold,m52_contrast_pass,delta_ablation_pass,monotonicity_pass
+-0.4285714285714286,0.3965014577259473,0.48571428571428577,0.3287230320699708,0.8285714285714287,0.04156268221574335,1.6798672377871884,3.904941598002212,7.77000777000777e-05,0.5,False,False,True

@@ -1,0 +1,22 @@
+section,key,value,detail
+global,diff,31.021835157606336,"std=48.099, sign_neg=0.24"
+global,gate,-13.604372914632167,"std=22.399, sign_neg=0.73"
+global,graph,-3.30978003607856,"std=22.104, sign_neg=0.53"
+global,moment,276.9758716159397,"std=253.067, sign_neg=0.00"
+acc1_diff_kappa,ate_low_kappa,59.26646762424045,
+acc1_diff_kappa,ate_high_kappa,12.19208017985026,
+acc1_diff_kappa,wilcoxon_lowk_vs_0_p,0.0001068115234375,
+acc1_diff_kappa,wilcoxon_highk_neg_p,0.9943999424576759,
+acc1_diff_kappa,wilcoxon_high_vs_low_p,0.0078125,
+acc1_diff_kappa,pass,False,
+acc2_moment_spike,ate_high_spike,321.5073411729601,
+acc2_moment_spike,ate_low_spike,210.17866728040906,
+acc2_moment_spike,wilcoxon_high_vs_low_p_twosided,0.01953125,
+acc2_moment_spike,wilcoxon_high_more_neg_p,0.994140625,
+acc2_moment_spike,pass,False,
+acc3_graph_corr,spearman_marketlevel_rho,0.7,
+acc3_graph_corr,p,0.1881204043741873,
+acc3_graph_corr,spearman_celllevel_rho,0.13914118498945363,
+acc3_graph_corr,p_cell,0.3619967874618518,
+acc3_graph_corr,pass,False,
+attribution,spearman_rho,-0.10526315789473684,"p=0.6587, target>=0.5"

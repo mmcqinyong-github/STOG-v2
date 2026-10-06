@@ -1,0 +1,12 @@
+section,key,value,detail
+arm_global,g1,243.0012990315755,"std=157.323, n=45, trainable=356180"
+arm_global,g2,270.20478990342883,"std=165.885, n=45, trainable=355101"
+arm_global,g3,268.86189609103735,"std=170.403, n=45, trainable=355101"
+arm_global,r1,325.84093204074435,"std=208.971, n=45, trainable=355101"
+arm_global,r2,316.7265416463216,"std=204.719, n=45, trainable=356183"
+gate_vs,g1_vs_g2,-0.0877398082032666,"rel ATE (g1-other)/other; CI95=[-0.1366,-0.0388], p=6.833e-05, frac_gate_better=0.73"
+gate_vs,g1_vs_g3,-0.0734982416099983,"rel ATE (g1-other)/other; CI95=[-0.1219,-0.0251], p=0.0004265, frac_gate_better=0.64"
+gate_vs,g1_vs_r1,-0.1931169904047203,"rel ATE (g1-other)/other; CI95=[-0.2684,-0.1178], p=1.041e-05, frac_gate_better=0.69"
+gate_vs,g1_vs_r2,-0.19090149184449312,"rel ATE (g1-other)/other; CI95=[-0.2596,-0.1222], p=1.703e-06, frac_gate_better=0.76"
+verdict,gate_semantics_holds,True,gate significantly better than BOTH r1 and r2
+verdict,any_residual_branch_story,False,gate NOT significantly better than trainable random residual (r2)

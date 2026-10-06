@@ -1,0 +1,55 @@
+# === (a) region purity (kNN k=5 LOO majority proportion) ===
+level,purity,null_mean,null_std,p_value_perm2000,n_cells
+expert,0.6399999999999999,0.6625,0.044937178371588976,0.7415,15
+family,0.6399999999999999,0.6617133333333333,0.041823943700548726,0.7375,15
+
+# === per-cell purity (expert level) ===
+market,best_expert,family,knn5_majority_prop,knn5_majority_prop_family
+BE,M47,decomposition,0.6,0.6
+BE,M47,decomposition,0.6,0.6
+BE,M47,decomposition,0.6,0.6
+DE,M47,decomposition,0.8,0.8
+DE,M63,attention,0.6,0.6
+DE,M63,attention,0.6,0.6
+FR,M63,attention,0.8,0.8
+FR,M63,attention,0.6,0.6
+FR,M47,decomposition,0.6,0.6
+NP,M47,decomposition,0.6,0.6
+NP,M47,decomposition,0.6,0.6
+NP,M47,decomposition,0.6,0.6
+PJM,M63,attention,0.8,0.8
+PJM,M63,attention,0.6,0.6
+PJM,M63,attention,0.6,0.6
+
+# === (b) markets in (alpha_hat,kappa_hat) plane ===
+market,alpha_hat,kappa_hat,best_expert,n_seeds_best,dist_to_theory_a1
+BE,1.3573275009791057,1.9858446915944417,M47,3,0.3573275009791057
+DE,1.893508791923523,0.5732897520065308,M63,2,0.893508791923523
+FR,1.7604697545369465,0.8706613779067993,M63,2,0.7604697545369465
+NP,2.048051595687866,2.245154857635498,M47,3,1.0480515956878662
+PJM,1.7230671644210815,1.116304596265157,M63,3,0.7230671644210815
+
+# theory alpha_hat=1 hit_rate=0.533; measured logistic boundary hit_rate=0.867
+
+# === (b) per-market signed distances to boundaries ===
+market,best_expert,mean_abs_dist_measured,mean_signed_dist_theory
+BE,M47,0.5579573361256245,0.3573275009791057
+DE,M63,0.5200804082209258,0.893508791923523
+FR,M63,0.30123323881053343,0.7604697545369467
+NP,M47,1.0729676491298246,1.0480515956878662
+PJM,M63,0.09132437870790015,0.7230671644210815
+
+# === (c) label-change rate vs distance (bins) ===
+bin_center,level,change_rate,n_pairs
+56.28797434280945,expert,0.42857142857142855,21
+144.23435335141744,expert,0.5714285714285714,21
+224.19008138137718,expert,0.7142857142857143,21
+340.6359520413811,expert,0.5238095238095238,21
+539.6154007872246,expert,0.42857142857142855,21
+56.28797434280945,family,0.42857142857142855,21
+144.23435335141744,family,0.5714285714285714,21
+224.19008138137718,family,0.7142857142857143,21
+340.6359520413811,family,0.5238095238095238,21
+539.6154007872246,family,0.42857142857142855,21
+
+# exp fit: expert lam=4321.8 R2=0.043 base_rate=0.533; family lam=4321.8 R2=0.043 base_rate=0.533
