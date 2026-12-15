@@ -1,3 +1,5 @@
+> Note: the current v3 release of this package is at `https://github.com/mmcqinyong-github/STOG-v3` (`tnnls/`). This directory is kept as the v2 archive.
+
 # Timing Changes the Winner: reproducibility package
 
 Code, frozen protocol definitions, result tables, figure source data, and Lean 4
