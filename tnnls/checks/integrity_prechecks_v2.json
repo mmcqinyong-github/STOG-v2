@@ -90,12 +90,12 @@
       "sha256": "a04073251a23cd8093aeca203b962dfb74c721f47d0b0ef555f4b6df0761397b"
     },
     "manuscript/build_v2/main_v2.pdf": {
-      "bytes": 410107,
-      "sha256": "65105cb02e4e044f1fb390f76cc813a71996a21a3a3a15e90d409cb24b08523c"
+      "bytes": 467083,
+      "sha256": "a1fb50e5b24cbfa71094e7971688c482c39c9d8b362b90f30a49639e1da56bee"
     },
     "manuscript/build_v2/supplement_v2.pdf": {
-      "bytes": 112570,
-      "sha256": "956352e82f6eabc7247229fe39c40bec8f36eda419a1f62d63f19c809e3b6532"
+      "bytes": 144919,
+      "sha256": "fa8ece77a46db7985818a2d727f8922b2843f0e9a2bcbb13ace6d75a28056ae6"
     },
     "experiments/manuscript_numbers_v2.py": {
       "bytes": 30489,
@@ -118,8 +118,8 @@
       "sha256": "9b2593ac1f2836e7f27893e8d38fa04db620b84344d47de6b07c815302dc33ff"
     },
     "experiments/plot_figures.py": {
-      "bytes": 22058,
-      "sha256": "9c5f407e401bffa4ef89d5849acdbd629f21606f2f6b7d3117a4b86d29b99e74"
+      "bytes": 22227,
+      "sha256": "329b2093b69d4dd79ae9a062c85efd3f830da96ea0a0724ffa7f878c94f96d01"
     },
     "proofs/AnchoredRegret.lean": {
       "bytes": 11406,
@@ -142,12 +142,12 @@
       "sha256": "65d37bc9cb01e421615e12367d8a26b7984119e553f4665b80079ea9d878c39f"
     },
     "checks/_tectonic_main_v2.log": {
-      "bytes": 4224,
-      "sha256": "733e92d53a6f2e0e4ce94262317f386e07cdda766ff84750307fd31230884740"
+      "bytes": 4257,
+      "sha256": "59b6c9c10476634394464bd6eb47d122e519dc33e55f6378802ed0ca5cc6a17b"
     },
     "checks/_tectonic_supp_v2.log": {
-      "bytes": 10560,
-      "sha256": "954f1606ca0bc0c498dbeb16bf8bf44d1c6acb81ba5fdfc65a369fe6a45b18f6"
+      "bytes": 10225,
+      "sha256": "65a91204007b58ae46cf170c340255f122acbbf8c8850b7b15aba955dc719b4b"
     },
     "experiments/results/causal_protocols/causal_metrics.csv": {
       "bytes": 47735,
