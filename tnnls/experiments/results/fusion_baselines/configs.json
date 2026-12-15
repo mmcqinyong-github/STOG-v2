@@ -1,0 +1,522 @@
+[
+  {
+    "market": "NP",
+    "seed": 42,
+    "topk": 1,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 4.781718580529709,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 38.01317548751831
+  },
+  {
+    "market": "PJM",
+    "seed": 42,
+    "topk": 3,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 85.02965439585164,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 36.832165479660034
+  },
+  {
+    "market": "BE",
+    "seed": 42,
+    "topk": 2,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 1961.73907114842,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 26.203601598739624
+  },
+  {
+    "market": "FR",
+    "seed": 42,
+    "topk": 2,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 53.46987980651007,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 5.551115123125783e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 32.97229075431824
+  },
+  {
+    "market": "DE",
+    "seed": 42,
+    "topk": 3,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 38.75000442230062,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 36.37193155288696
+  },
+  {
+    "market": "NP",
+    "seed": 3407,
+    "topk": 1,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 5.693291118051601,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 37.328937292099
+  },
+  {
+    "market": "PJM",
+    "seed": 3407,
+    "topk": 2,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 85.16815051009935,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 37.258954763412476
+  },
+  {
+    "market": "BE",
+    "seed": 3407,
+    "topk": 2,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 2009.2081407315404,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 4.440892098500626e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 29.465508460998535
+  },
+  {
+    "market": "FR",
+    "seed": 3407,
+    "topk": 2,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 52.3176066583275,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 4.440892098500626e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 31.888476848602295
+  },
+  {
+    "market": "DE",
+    "seed": 3407,
+    "topk": 3,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 37.75364364571526,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 5.551115123125783e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 38.55797362327576
+  },
+  {
+    "market": "NP",
+    "seed": 7,
+    "topk": 1,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 5.537879223766885,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 5.551115123125783e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 40.73669791221619
+  },
+  {
+    "market": "PJM",
+    "seed": 7,
+    "topk": 2,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 86.63649455831691,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 5.551115123125783e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 31.122288465499878
+  },
+  {
+    "market": "BE",
+    "seed": 7,
+    "topk": 3,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 1975.0015708972867,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 7.771561172376096e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 33.020960569381714
+  },
+  {
+    "market": "FR",
+    "seed": 7,
+    "topk": 2,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 51.08194352866439,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 5.551115123125783e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 37.07839298248291
+  },
+  {
+    "market": "DE",
+    "seed": 7,
+    "topk": 5,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 39.01782915107658,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 31.464810609817505
+  },
+  {
+    "market": "NP",
+    "seed": 12345,
+    "topk": 1,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 5.190678810027609,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 30.9682719707489
+  },
+  {
+    "market": "PJM",
+    "seed": 12345,
+    "topk": 3,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 87.11257612060527,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 37.05211424827576
+  },
+  {
+    "market": "BE",
+    "seed": 12345,
+    "topk": 2,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 1970.6845781769475,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 31.189549922943115
+  },
+  {
+    "market": "FR",
+    "seed": 12345,
+    "topk": 2,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 47.42031429586977,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 34.81708836555481
+  },
+  {
+    "market": "DE",
+    "seed": 12345,
+    "topk": 3,
+    "online_selected": {
+      "eta": 100.0,
+      "share": 0.01
+    },
+    "online_alternative": {
+      "eta": 100.0,
+      "share": 0.0
+    },
+    "timefuse_lite": {
+      "best_validation_mse": 37.17229389583926,
+      "epochs": 300,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0,
+      "optimizer": "L-BFGS-B",
+      "optimizer_success": true,
+      "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    "timefuse_weight_sum_error": 6.661338147750939e-16,
+    "n_validation_fit": 4177,
+    "n_validation_early_stop": 1045,
+    "elapsed_seconds": 29.82213592529297
+  }
+]

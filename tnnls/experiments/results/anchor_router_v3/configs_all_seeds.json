@@ -1,0 +1,627 @@
+[
+  {
+    "market": "NP",
+    "seed": 2021,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 0.5,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 0.5,
+      "delta": -0.5,
+      "val_mse": 4.4928643259918255,
+      "val_gate_mean": 0.3741229191379485
+    },
+    "online": {
+      "eta": 1.0,
+      "initial": 0.75,
+      "val_mse": 4.49282512619577,
+      "val_weight": 0.9969957231826314
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 30.247310638427734
+  },
+  {
+    "market": "PJM",
+    "seed": 2021,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 0.0,
+      "k": 5,
+      "tau": 0.5,
+      "amplitude": 0.75,
+      "delta": -0.5,
+      "val_mse": 37.04768400300873,
+      "val_gate_mean": 0.588554693486799
+    },
+    "online": {
+      "eta": 1.0,
+      "initial": 0.75,
+      "val_mse": 37.04539017141612,
+      "val_weight": 0.9937655944567171
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 29.881840705871582
+  },
+  {
+    "market": "BE",
+    "seed": 2021,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 1.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": 0.0,
+      "val_mse": 475.1916345845463,
+      "val_gate_mean": 0.5116617669279271
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 475.1916345845463,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.12476634979248
+  },
+  {
+    "market": "FR",
+    "seed": 2021,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 1.0,
+      "k": 5,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 39.48343211936451,
+      "val_gate_mean": 0.7448681793504552
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 39.48343211936451,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 27.920366764068604
+  },
+  {
+    "market": "DE",
+    "seed": 2021,
+    "anchor": "M47",
+    "static": {
+      "lam": 1.0,
+      "k": 5,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 33.41143411206395,
+      "val_gate_mean": 0.740695800235918
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 33.41143411206395,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 2.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.393147468566895
+  },
+  {
+    "market": "NP",
+    "seed": 42,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 0.75,
+      "delta": -0.5,
+      "val_mse": 4.516490357376993,
+      "val_gate_mean": 0.5485633959269217
+    },
+    "online": {
+      "eta": 1.0,
+      "initial": 0.25,
+      "val_mse": 4.506243979840546,
+      "val_weight": 0.9089539405220174
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 29.966097593307495
+  },
+  {
+    "market": "PJM",
+    "seed": 42,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 1.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 36.39178019576261,
+      "val_gate_mean": 0.7599134483012296
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 36.39178019576261,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.08554458618164
+  },
+  {
+    "market": "BE",
+    "seed": 42,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 0.5,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 0.75,
+      "delta": -0.5,
+      "val_mse": 476.02127147260035,
+      "val_gate_mean": 0.5608389105266486
+    },
+    "online": {
+      "eta": 20.0,
+      "initial": 0.5,
+      "val_mse": 476.01580357771417,
+      "val_weight": 0.9919046892690975
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 29.621912240982056
+  },
+  {
+    "market": "FR",
+    "seed": 42,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 39.28985994432232,
+      "val_gate_mean": 0.7647389199129415
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 39.28985994432232,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 27.24000644683838
+  },
+  {
+    "market": "DE",
+    "seed": 42,
+    "anchor": "M47",
+    "static": {
+      "lam": 1.0,
+      "k": 5,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 33.183592494221145,
+      "val_gate_mean": 0.7445082794281211
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 33.183592494221145,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.483680725097656
+  },
+  {
+    "market": "NP",
+    "seed": 3407,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 0.75,
+      "delta": -0.5,
+      "val_mse": 4.494869263218662,
+      "val_gate_mean": 0.5485375043091292
+    },
+    "online": {
+      "eta": 5.0,
+      "initial": 0.25,
+      "val_mse": 4.480521958081998,
+      "val_weight": 0.9379139335008218
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 29.755276203155518
+  },
+  {
+    "market": "PJM",
+    "seed": 3407,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 0.0,
+      "k": 5,
+      "tau": 0.5,
+      "amplitude": 0.75,
+      "delta": -0.5,
+      "val_mse": 36.819167375393555,
+      "val_gate_mean": 0.5852527911348763
+    },
+    "online": {
+      "eta": 1.0,
+      "initial": 0.25,
+      "val_mse": 36.79987383835017,
+      "val_weight": 0.9714292579129025
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 29.92391586303711
+  },
+  {
+    "market": "BE",
+    "seed": 3407,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": 0.0,
+      "val_mse": 475.0044193360133,
+      "val_gate_mean": 0.5165574264635314
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 475.0044193360133,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 27.743117332458496
+  },
+  {
+    "market": "FR",
+    "seed": 3407,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 40.08385789650045,
+      "val_gate_mean": 0.7436139342009644
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 40.08385789650045,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.62370491027832
+  },
+  {
+    "market": "DE",
+    "seed": 3407,
+    "anchor": "M47",
+    "static": {
+      "lam": 1.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 32.89952753822627,
+      "val_gate_mean": 0.7378879187616497
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 32.89952753822627,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 1.5,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.16920757293701
+  },
+  {
+    "market": "NP",
+    "seed": 7,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 5,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": 0.0,
+      "val_mse": 4.507009030658469,
+      "val_gate_mean": 0.5007678274661158
+    },
+    "online": {
+      "eta": 1.0,
+      "initial": 0.5,
+      "val_mse": 4.497718924873278,
+      "val_weight": 0.9282047430901489
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 30.423598051071167
+  },
+  {
+    "market": "PJM",
+    "seed": 7,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 0.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 0.75,
+      "delta": -0.5,
+      "val_mse": 37.387257839350205,
+      "val_gate_mean": 0.5841519133124111
+    },
+    "online": {
+      "eta": 1.0,
+      "initial": 0.75,
+      "val_mse": 37.386947006757396,
+      "val_weight": 0.9962495624325828
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 30.107544660568237
+  },
+  {
+    "market": "BE",
+    "seed": 7,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 0.75,
+      "delta": -0.5,
+      "val_mse": 474.5401865824338,
+      "val_gate_mean": 0.5580317594811268
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 474.5401865824338,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.377891778945923
+  },
+  {
+    "market": "FR",
+    "seed": 7,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 39.96023045140543,
+      "val_gate_mean": 0.7515333736081589
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 39.96023045140543,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.550697088241577
+  },
+  {
+    "market": "DE",
+    "seed": 7,
+    "anchor": "M47",
+    "static": {
+      "lam": 0.0,
+      "k": 5,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 33.428615576778846,
+      "val_gate_mean": 0.7656738558479985
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 33.428615576778846,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 1.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.291927576065063
+  },
+  {
+    "market": "NP",
+    "seed": 12345,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 0.75,
+      "delta": -0.5,
+      "val_mse": 4.511230165348544,
+      "val_gate_mean": 0.5484375125379586
+    },
+    "online": {
+      "eta": 1.0,
+      "initial": 0.5,
+      "val_mse": 4.505440493740561,
+      "val_weight": 0.9276119146930131
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 29.589436054229736
+  },
+  {
+    "market": "PJM",
+    "seed": 12345,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 0.5,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 36.38865302242479,
+      "val_gate_mean": 0.7545206178733987
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 36.38865302242479,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.67838740348816
+  },
+  {
+    "market": "BE",
+    "seed": 12345,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": 0.0,
+      "val_mse": 473.7697425548634,
+      "val_gate_mean": 0.5158649563704528
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 473.7697425548634,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 27.9168643951416
+  },
+  {
+    "market": "FR",
+    "seed": 12345,
+    "anchor": "LEAR",
+    "static": {
+      "lam": 2.0,
+      "k": 3,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 39.93633989600275,
+      "val_gate_mean": 0.739001465449809
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 39.93633989600275,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 3.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.278643369674683
+  },
+  {
+    "market": "DE",
+    "seed": 12345,
+    "anchor": "M47",
+    "static": {
+      "lam": 0.0,
+      "k": 5,
+      "tau": 1.0,
+      "amplitude": 1.0,
+      "delta": -0.5,
+      "val_mse": 33.34198862232211,
+      "val_gate_mean": 0.7643460352885726
+    },
+    "online": {
+      "eta": 0.0,
+      "initial": 1.0,
+      "val_mse": 33.34198862232211,
+      "val_weight": 1.0
+    },
+    "corrected_fixedK_lambda": 2.0,
+    "train_windows": 36557,
+    "validation_windows": 5222,
+    "test_windows": 10446,
+    "elapsed_seconds": 28.513732433319092
+  }
+]

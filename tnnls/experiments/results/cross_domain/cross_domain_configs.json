@@ -1,0 +1,1082 @@
+[
+  {
+    "dataset": "ETTm1",
+    "seed": 2021,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "RidgeAR",
+    "scale": 0.010332315228879452,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.021267002839647404,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.5
+    },
+    "validation_origins": 283,
+    "test_origins": 864
+  },
+  {
+    "dataset": "ETTm1",
+    "seed": 2021,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "RidgeAR",
+    "scale": 0.010364330373704433,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.020602980896002272,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 10.0,
+      "initial": 0.75
+    },
+    "validation_origins": 6777,
+    "test_origins": 20713
+  },
+  {
+    "dataset": "ETTm1",
+    "seed": 42,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "RidgeAR",
+    "scale": 0.010332315228879452,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.021267002839647404,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.5
+    },
+    "validation_origins": 283,
+    "test_origins": 864
+  },
+  {
+    "dataset": "ETTm1",
+    "seed": 42,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "RidgeAR",
+    "scale": 0.010364330373704433,
+    "topk_k": 5,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.020602980896002272,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 10.0,
+      "initial": 0.75
+    },
+    "validation_origins": 6777,
+    "test_origins": 20713
+  },
+  {
+    "dataset": "ETTm1",
+    "seed": 3407,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "RidgeAR",
+    "scale": 0.010332315228879452,
+    "topk_k": 3,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.021267002839647404,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.5
+    },
+    "validation_origins": 283,
+    "test_origins": 864
+  },
+  {
+    "dataset": "ETTm1",
+    "seed": 3407,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "RidgeAR",
+    "scale": 0.010364330373704433,
+    "topk_k": 3,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.020602980896002272,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 10.0,
+      "initial": 0.75
+    },
+    "validation_origins": 6777,
+    "test_origins": 20713
+  },
+  {
+    "dataset": "ETTm1",
+    "seed": 7,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "RidgeAR",
+    "scale": 0.010332315228879452,
+    "topk_k": 3,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.021267002839647404,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.5
+    },
+    "validation_origins": 283,
+    "test_origins": 864
+  },
+  {
+    "dataset": "ETTm1",
+    "seed": 7,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "RidgeAR",
+    "scale": 0.010364330373704433,
+    "topk_k": 5,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.020602980896002272,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 10.0,
+      "initial": 0.75
+    },
+    "validation_origins": 6777,
+    "test_origins": 20713
+  },
+  {
+    "dataset": "ETTm1",
+    "seed": 12345,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "RidgeAR",
+    "scale": 0.010332315228879452,
+    "topk_k": 3,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.021267002839647404,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.5
+    },
+    "validation_origins": 283,
+    "test_origins": 864
+  },
+  {
+    "dataset": "ETTm1",
+    "seed": 12345,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "RidgeAR",
+    "scale": 0.010364330373704433,
+    "topk_k": 5,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.020602980896002272,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 10.0,
+      "initial": 0.75
+    },
+    "validation_origins": 6777,
+    "test_origins": 20713
+  },
+  {
+    "dataset": "Weather",
+    "seed": 2021,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "RidgeAR",
+    "scale": 0.0150347501039505,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.04072500782790141,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.75
+    },
+    "validation_origins": 212,
+    "test_origins": 651
+  },
+  {
+    "dataset": "Weather",
+    "seed": 2021,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "RidgeAR",
+    "scale": 0.013692510314285755,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.03762559881725367,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.25
+    },
+    "validation_origins": 5078,
+    "test_origins": 15619
+  },
+  {
+    "dataset": "Weather",
+    "seed": 42,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "MLP",
+    "scale": 0.017048433423042297,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.04003632440110433,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 10.0,
+      "initial": 0.75
+    },
+    "validation_origins": 212,
+    "test_origins": 651
+  },
+  {
+    "dataset": "Weather",
+    "seed": 42,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "RidgeAR",
+    "scale": 0.013692510314285755,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.03762559881725367,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.25
+    },
+    "validation_origins": 5078,
+    "test_origins": 15619
+  },
+  {
+    "dataset": "Weather",
+    "seed": 3407,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "MLP",
+    "scale": 0.01650986634194851,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.03945730835636746,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 5.0,
+      "initial": 0.25
+    },
+    "validation_origins": 212,
+    "test_origins": 651
+  },
+  {
+    "dataset": "Weather",
+    "seed": 3407,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "RidgeAR",
+    "scale": 0.013692510314285755,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.03762559881725367,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.25
+    },
+    "validation_origins": 5078,
+    "test_origins": 15619
+  },
+  {
+    "dataset": "Weather",
+    "seed": 7,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "RidgeAR",
+    "scale": 0.0150347501039505,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.04072500782790141,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.75
+    },
+    "validation_origins": 212,
+    "test_origins": 651
+  },
+  {
+    "dataset": "Weather",
+    "seed": 7,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "RidgeAR",
+    "scale": 0.013692510314285755,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.03762559881725367,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.25
+    },
+    "validation_origins": 5078,
+    "test_origins": 15619
+  },
+  {
+    "dataset": "Weather",
+    "seed": 12345,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "MLP",
+    "scale": 0.016075482591986656,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.039518145250630056,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.75
+    },
+    "validation_origins": 212,
+    "test_origins": 651
+  },
+  {
+    "dataset": "Weather",
+    "seed": 12345,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "RidgeAR",
+    "scale": 0.013692510314285755,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.03762559881725367,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.25
+    },
+    "validation_origins": 5078,
+    "test_origins": 15619
+  },
+  {
+    "dataset": "Traffic",
+    "seed": 2021,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "MLP",
+    "scale": 0.037866536527872086,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.068475815549113,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 10.0,
+      "initial": 0.25
+    },
+    "validation_origins": 66,
+    "test_origins": 212
+  },
+  {
+    "dataset": "Traffic",
+    "seed": 2021,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "MLP",
+    "scale": 0.03974447026848793,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.07173920865483281,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 10.0,
+      "initial": 0.75
+    },
+    "validation_origins": 1563,
+    "test_origins": 5073
+  },
+  {
+    "dataset": "Traffic",
+    "seed": 42,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "MLP",
+    "scale": 0.035583529621362686,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.06428688136028467,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.25
+    },
+    "validation_origins": 66,
+    "test_origins": 212
+  },
+  {
+    "dataset": "Traffic",
+    "seed": 42,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "MLP",
+    "scale": 0.035850293934345245,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.06764530346381926,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.25
+    },
+    "validation_origins": 1563,
+    "test_origins": 5073
+  },
+  {
+    "dataset": "Traffic",
+    "seed": 3407,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "MLP",
+    "scale": 0.031646136194467545,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.06152323359924339,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.75
+    },
+    "validation_origins": 66,
+    "test_origins": 212
+  },
+  {
+    "dataset": "Traffic",
+    "seed": 3407,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "MLP",
+    "scale": 0.03643641993403435,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.06818214857507238,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.75
+    },
+    "validation_origins": 1563,
+    "test_origins": 5073
+  },
+  {
+    "dataset": "Traffic",
+    "seed": 7,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "MLP",
+    "scale": 0.040102310478687286,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.06829246435338508,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 1.0,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.25
+    },
+    "validation_origins": 66,
+    "test_origins": 212
+  },
+  {
+    "dataset": "Traffic",
+    "seed": 7,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "MLP",
+    "scale": 0.038876861333847046,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.0707093175815065,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 10.0,
+      "initial": 0.5
+    },
+    "validation_origins": 1563,
+    "test_origins": 5073
+  },
+  {
+    "dataset": "Traffic",
+    "seed": 12345,
+    "protocol": "block_aligned",
+    "stride": 24,
+    "delay": 1,
+    "anchor": "MLP",
+    "scale": 0.04276517778635025,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.07384816759632366,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 1.0,
+        "share": 0.1
+      }
+    },
+    "anchor_online": {
+      "eta": 10.0,
+      "initial": 0.25
+    },
+    "validation_origins": 66,
+    "test_origins": 212
+  },
+  {
+    "dataset": "Traffic",
+    "seed": 12345,
+    "protocol": "dense_delayed",
+    "stride": 1,
+    "delay": 24,
+    "anchor": "MLP",
+    "scale": 0.03978161886334419,
+    "topk_k": 2,
+    "fixedK_lambda": 2.0,
+    "static": {
+      "lam": 0.0,
+      "k": 1,
+      "tau": 0.5,
+      "amplitude": 0.0,
+      "delta": -0.5,
+      "val_mse": 0.07225344757952222,
+      "val_gate_mean": 0.0
+    },
+    "online": {
+      "Hedge": {
+        "eta": 0.1,
+        "share": 0.0
+      },
+      "FixedShare": {
+        "eta": 0.1,
+        "share": 0.01
+      }
+    },
+    "anchor_online": {
+      "eta": 20.0,
+      "initial": 0.25
+    },
+    "validation_origins": 1563,
+    "test_origins": 5073
+  }
+]

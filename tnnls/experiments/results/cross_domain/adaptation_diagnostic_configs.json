@@ -1,0 +1,56 @@
+[
+  {
+    "dataset": "ETTm1",
+    "protocol": "block_aligned",
+    "alpha": 10.0,
+    "lr": 1e-05,
+    "val_mse_frozen": 0.021283822406546173,
+    "val_mse_online": 0.021284035152998166,
+    "n_val_origins": 283
+  },
+  {
+    "dataset": "ETTm1",
+    "protocol": "dense_delayed",
+    "alpha": 1.0,
+    "lr": 1e-05,
+    "val_mse_frozen": 0.020553320450042135,
+    "val_mse_online": 0.020552637728816214,
+    "n_val_origins": 6777
+  },
+  {
+    "dataset": "Weather",
+    "protocol": "block_aligned",
+    "alpha": 10.0,
+    "lr": 1e-05,
+    "val_mse_frozen": 0.04006705000130302,
+    "val_mse_online": 0.040067513438932556,
+    "n_val_origins": 212
+  },
+  {
+    "dataset": "Weather",
+    "protocol": "dense_delayed",
+    "alpha": 1.0,
+    "lr": 1e-05,
+    "val_mse_frozen": 0.03755766094940792,
+    "val_mse_online": 0.03762883521334937,
+    "n_val_origins": 5078
+  },
+  {
+    "dataset": "Traffic",
+    "protocol": "block_aligned",
+    "alpha": 10.0,
+    "lr": 0.01,
+    "val_mse_frozen": 0.07525121526073576,
+    "val_mse_online": 0.06676610358283361,
+    "n_val_origins": 66
+  },
+  {
+    "dataset": "Traffic",
+    "protocol": "dense_delayed",
+    "alpha": 10.0,
+    "lr": 0.001,
+    "val_mse_frozen": 0.0771743108127655,
+    "val_mse_online": 0.07176504887023304,
+    "n_val_origins": 1563
+  }
+]
