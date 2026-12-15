@@ -1,0 +1,70 @@
+{
+  "scope": "Local citation, placeholder, stock-phrasing, and author-version overlap prechecks for TNNLS v2 only.",
+  "not_external_similarity_check": true,
+  "not_ai_origin_detection": true,
+  "main_word_count_approx": 5111,
+  "abstract_word_count_approx": 245,
+  "citation_keys": 32,
+  "cited_keys": 32,
+  "missing_citation_keys": [],
+  "duplicate_bib_keys": [],
+  "duplicate_dois": [],
+  "unused_bib_keys": [],
+  "stock_phrase_counts_for_manual_edit": {
+    "it is important to note": 0,
+    "delve": 0,
+    "in today's": 0,
+    "moreover": 0,
+    "furthermore": 0,
+    "in conclusion": 0,
+    "not only": 1
+  },
+  "placeholder_counts": {
+    "\\bTODO\\b": 0,
+    "\\bTBD\\b": 0,
+    "Working Draft": 0,
+    "working draft": 0,
+    "before submission": 0,
+    "must be inserted": 0,
+    "to be completed": 0,
+    "must be retained": 0,
+    "\\bgenerated\\b": 0,
+    "\\bgenerator\\b": 0,
+    "\\bPython\\b": 1,
+    "Matplotlib": 0
+  },
+  "author_version_overlap": [
+    {
+      "source": "versions\\Energy-Economics\\manuscript_ee.md",
+      "role": "prior submission of the author (independent target venue)",
+      "new_12gram_positions": 5100,
+      "shared_12gram_positions": 0,
+      "shared_percent": 0.0,
+      "longest_matches": []
+    },
+    {
+      "source": "versions\\IJF\\manuscript_ijf.md",
+      "role": "prior submission of the author (independent target venue)",
+      "new_12gram_positions": 5100,
+      "shared_12gram_positions": 0,
+      "shared_percent": 0.0,
+      "longest_matches": []
+    },
+    {
+      "source": "versions\\NMI\\_merged_manuscript.md",
+      "role": "prior submission of the author (independent target venue)",
+      "new_12gram_positions": 5100,
+      "shared_12gram_positions": 0,
+      "shared_percent": 0.0,
+      "longest_matches": []
+    },
+    {
+      "source": "versions/TNNLS-v1-archive (internal predecessor, unpublished)",
+      "role": "internal v1 of the same working paper; high overlap expected and not a similarity concern",
+      "new_12gram_positions": 5100,
+      "shared_12gram_positions": 3295,
+      "shared_percent": 64.608,
+      "longest_matches": []
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+'exp_neg_le_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'one_step_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'normalizer_posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exponential_weights_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'uniform_exponential_weights_regret' depends on axioms: [propext, Classical.choice, Quot.sound]

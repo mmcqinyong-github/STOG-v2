@@ -1,0 +1,20 @@
+test_arrived_label_is_used_at_the_current_origin (test_causal_aggregation_v2.CausalAggregationTests.test_arrived_label_is_used_at_the_current_origin) ... ok
+test_causal_persistence_has_uniform_warmup_and_delayed_winner (test_causal_aggregation_v2.CausalAggregationTests.test_causal_persistence_has_uniform_warmup_and_delayed_winner) ... ok
+test_delay_one_matches_ordinary_prequential_all_expert (test_causal_aggregation_v2.CausalAggregationTests.test_delay_one_matches_ordinary_prequential_all_expert) ... ok
+test_delay_one_matches_ordinary_prequential_two_expert (test_causal_aggregation_v2.CausalAggregationTests.test_delay_one_matches_ordinary_prequential_two_expert) ... ok
+test_delayed_aggregation_ignores_current_and_future_labels (test_causal_aggregation_v2.CausalAggregationTests.test_delayed_aggregation_ignores_current_and_future_labels) ... ok
+test_delayed_two_expert_aggregation_ignores_unarrived_labels (test_causal_aggregation_v2.CausalAggregationTests.test_delayed_two_expert_aggregation_ignores_unarrived_labels) ... ok
+test_candidate_grid_contains_pure_static_fallback (test_anchor_router_protocol.AnchorRouterProtocolTests.test_candidate_grid_contains_pure_static_fallback) ... ok
+test_current_target_does_not_change_current_prediction (test_anchor_router_protocol.AnchorRouterProtocolTests.test_current_target_does_not_change_current_prediction) ... ok
+test_zero_learning_rate_with_unit_initial_weight_returns_static (test_anchor_router_protocol.AnchorRouterProtocolTests.test_zero_learning_rate_with_unit_initial_weight_returns_static) ... ok
+test_fixed_share_retains_positive_expert_mass (test_fusion_baselines.FusionBaselineTests.test_fixed_share_retains_positive_expert_mass) ... ok
+test_hedge_current_target_does_not_change_current_prediction (test_fusion_baselines.FusionBaselineTests.test_hedge_current_target_does_not_change_current_prediction) ... ok
+test_linear_fusor_learns_input_dependent_weights (test_fusion_baselines.FusionBaselineTests.test_linear_fusor_learns_input_dependent_weights) ... ok
+test_online_loss_scale_must_be_supplied_from_validation (test_fusion_baselines.FusionBaselineTests.test_online_loss_scale_must_be_supplied_from_validation) ... ok
+test_static_topk_is_a_convex_combination (test_fusion_baselines.FusionBaselineTests.test_static_topk_is_a_convex_combination) ... ok
+test_timefuse_logits_have_normalized_weights (test_fusion_baselines.FusionBaselineTests.test_timefuse_logits_have_normalized_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.030s
+
+OK

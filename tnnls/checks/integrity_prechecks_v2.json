@@ -1,0 +1,201 @@
+{
+  "status": "passed",
+  "scope": "Internal consistency for TNNLS v2 only; PDF compilation and external bibliographic similarity are separate checks.",
+  "pool_size": 21,
+  "pool": [
+    "M01",
+    "M03",
+    "M14",
+    "M17",
+    "M18",
+    "M31",
+    "M47",
+    "M50",
+    "M52",
+    "M55",
+    "M63",
+    "M89",
+    "M117",
+    "M220",
+    "M233",
+    "N01",
+    "N07",
+    "N08",
+    "N10",
+    "MSTL",
+    "LEAR"
+  ],
+  "metric_rows": 650,
+  "configuration_records": 50,
+  "origin_blocks": 50,
+  "online_identical_configurations": 46,
+  "online_changed_configurations": [
+    {
+      "protocol": "daily",
+      "market": "DE",
+      "seed": 7
+    },
+    {
+      "protocol": "daily",
+      "market": "DE",
+      "seed": 42
+    },
+    {
+      "protocol": "daily",
+      "market": "DE",
+      "seed": 3407
+    },
+    {
+      "protocol": "daily",
+      "market": "DE",
+      "seed": 12345
+    }
+  ],
+  "no_update_selected": 46,
+  "no_update_selected_if_or": 46,
+  "v1_archive_unchanged": true,
+  "supplement_inputs_v2_si": true,
+  "figures_verified": [
+    "fig1_feedback_timing",
+    "fig2_daily_routing",
+    "fig3_protocol_shift",
+    "fig4_aggregation_diagnostics",
+    "fig5_cross_domain"
+  ],
+  "cross_domain_rows": 360,
+  "cross_domain_configs": 30,
+  "artifact_manifest": {
+    "manuscript/main_v2.tex": {
+      "bytes": 40924,
+      "sha256": "cefa47c7bff9721ef5a93d46d7137512aaa211bc3df77a5c6478388fe0c7c3fa"
+    },
+    "manuscript/abstract_v2.tex": {
+      "bytes": 1739,
+      "sha256": "b2ca918736ff8110fe1540c189999bf1c61515b2e1fe40ed669ad0e57022b28c"
+    },
+    "manuscript/results_text_v2.tex": {
+      "bytes": 14053,
+      "sha256": "c02b829e7e740907cd8bb58c647ce9c8a8e12c55b2bcb7eb56a35b84220ae5ec"
+    },
+    "manuscript/supplement_v2.tex": {
+      "bytes": 22173,
+      "sha256": "d4878a1fd4baa30779722c771e4d84f3d81b160080b3bfe622f5b3d2cacac93d"
+    },
+    "manuscript/si_tables_v2.tex": {
+      "bytes": 8088,
+      "sha256": "7bfac2362845aebb98fa74f8f9b26a5a7b7d40b0ae09e8e0e84d37d11a8e6005"
+    },
+    "manuscript/references_v2.bib": {
+      "bytes": 13324,
+      "sha256": "a04073251a23cd8093aeca203b962dfb74c721f47d0b0ef555f4b6df0761397b"
+    },
+    "manuscript/build_v2/main_v2.pdf": {
+      "bytes": 410107,
+      "sha256": "65105cb02e4e044f1fb390f76cc813a71996a21a3a3a15e90d409cb24b08523c"
+    },
+    "manuscript/build_v2/supplement_v2.pdf": {
+      "bytes": 112570,
+      "sha256": "956352e82f6eabc7247229fe39c40bec8f36eda419a1f62d63f19c809e3b6532"
+    },
+    "experiments/manuscript_numbers_v2.py": {
+      "bytes": 30489,
+      "sha256": "11ef415fbdc451c29ea87563c34dd0ad435e845f663f4c51284bede2a1c34ff3"
+    },
+    "experiments/test_causal_aggregation_v2.py": {
+      "bytes": 4555,
+      "sha256": "8a99e4f9c996ae37cb3e910147c4c228652f4f9e98cf8a4d61bb93bbf74cc386"
+    },
+    "experiments/CAUSAL_PROTOCOL.md": {
+      "bytes": 3726,
+      "sha256": "b13c72bc3d8733eafde8e99d0a8f176126dfe648babfa69ce56dbf8fb4c44252"
+    },
+    "experiments/run_causal_protocols.py": {
+      "bytes": 10375,
+      "sha256": "11d8ae67e08fb6eff68b9089c293228684588e668968ad9f890b554619949e4a"
+    },
+    "experiments/analyze_causal_protocols.py": {
+      "bytes": 9033,
+      "sha256": "9b2593ac1f2836e7f27893e8d38fa04db620b84344d47de6b07c815302dc33ff"
+    },
+    "experiments/plot_figures.py": {
+      "bytes": 22058,
+      "sha256": "9c5f407e401bffa4ef89d5849acdbd629f21606f2f6b7d3117a4b86d29b99e74"
+    },
+    "proofs/AnchoredRegret.lean": {
+      "bytes": 11406,
+      "sha256": "cfa7fe347e5630d97b701efe0733381b36a4138233368fbd60bd430a2513c4d6"
+    },
+    "checks/anchored_regret_compile.log": {
+      "bytes": 667,
+      "sha256": "4269145297e27eb7d22de7cadd7799270db928716bb5a084153c01b46e6e1ca4"
+    },
+    "checks/anchored_regret_axioms.log": {
+      "bytes": 428,
+      "sha256": "dad7fabb09f618656b7a23afe4d3c3b9a3dc3323208248b7eafff3ec00417b08"
+    },
+    "checks/causal_aggregation_v2_tests.log": {
+      "bytes": 1145,
+      "sha256": "61a78097c55f94f152a0ede45dc88f27e3f91870ad6da927f29fa61506672322"
+    },
+    "checks/all_tests_v2.log": {
+      "bytes": 2584,
+      "sha256": "65d37bc9cb01e421615e12367d8a26b7984119e553f4665b80079ea9d878c39f"
+    },
+    "checks/_tectonic_main_v2.log": {
+      "bytes": 4224,
+      "sha256": "733e92d53a6f2e0e4ce94262317f386e07cdda766ff84750307fd31230884740"
+    },
+    "checks/_tectonic_supp_v2.log": {
+      "bytes": 10560,
+      "sha256": "954f1606ca0bc0c498dbeb16bf8bf44d1c6acb81ba5fdfc65a369fe6a45b18f6"
+    },
+    "experiments/results/causal_protocols/causal_metrics.csv": {
+      "bytes": 47735,
+      "sha256": "54d4d10cc5d8896beea5d2fda9dfcbff5239a6dd20bbbb213f2de87deebbe60f"
+    },
+    "experiments/results/causal_protocols/causal_configs_validated.json": {
+      "bytes": 23853,
+      "sha256": "4656e4d56f8e749035861764bdbba6d92c4ae826327180b03047f42f3f264cf8"
+    },
+    "experiments/cross_domain_timing.py": {
+      "bytes": 21930,
+      "sha256": "bb35d6e9750498cbe63fad3cc57a84b685c9b86981a65bdd9b5de8173b30ccc2"
+    },
+    "experiments/adaptation_diagnostic.py": {
+      "bytes": 4650,
+      "sha256": "c8e939c0853481775b2f12e36c72b4419d7f98e3fc9fe5cd9a46449861864d0f"
+    },
+    "experiments/results/cross_domain/cross_domain_metrics.csv": {
+      "bytes": 38407,
+      "sha256": "476db439594af4ca41905f2619edd95b74be02fa4b6a63bff38d534f16cede34"
+    },
+    "experiments/results/cross_domain/cross_domain_configs.json": {
+      "bytes": 21817,
+      "sha256": "5ad540b66ffc49d39a0140a80e0adba80fedddc88553a2d567c1e5459395adf9"
+    },
+    "experiments/results/cross_domain/intervals.csv": {
+      "bytes": 1963,
+      "sha256": "dedc40586ddd4b344d21fd45eaddb6467d13200b6d789306970d05b51f66bf53"
+    },
+    "experiments/results/cross_domain/adaptation_diagnostic.csv": {
+      "bytes": 996,
+      "sha256": "d6b5420e27429e713bb905a4312241e0adc49bf33e04faed9eaf13565c9a4ec1"
+    },
+    "experiments/results/cross_domain/adaptation_diagnostic_configs.json": {
+      "bytes": 1346,
+      "sha256": "84b7a3f2139fd2b60621862e88aeef88782aff72fcfdb81bc718f8e6e4a58188"
+    },
+    "figures/source_data/fig5_cross_domain.csv": {
+      "bytes": 2137,
+      "sha256": "ac326225255fc7db402a7856c98a92bfaf31f184a19d479b87fec3dce5d41266"
+    },
+    "checks/cross_domain_run.log": {
+      "bytes": 7449,
+      "sha256": "5eeee7eb1c5db45fbcc44c69b1f1cb9f7b09e3cc305bb58b869c45cb55b6a642"
+    },
+    "checks/adaptation_diagnostic.log": {
+      "bytes": 418,
+      "sha256": "f013b900bed7d1caa8eeca58c1d16cf33b1eb2421fb3cc494056f29a24f890ba"
+    }
+  }
+}

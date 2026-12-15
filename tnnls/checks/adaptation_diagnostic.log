@@ -1,0 +1,6 @@
+ADAPT_DONE ETTm1 block_aligned frozen 0.0137 online 0.0136 lr 1e-05
+ADAPT_DONE ETTm1 dense_delayed frozen 0.0149 online 0.0148 lr 1e-05
+ADAPT_DONE Weather block_aligned frozen 0.021 online 0.021 lr 1e-05
+ADAPT_DONE Weather dense_delayed frozen 0.0213 online 0.0213 lr 1e-05
+ADAPT_DONE Traffic block_aligned frozen 0.1344 online 0.1214 lr 0.01
+ADAPT_DONE Traffic dense_delayed frozen 0.1362 online 0.119 lr 0.001

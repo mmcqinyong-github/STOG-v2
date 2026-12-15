@@ -1,0 +1,55 @@
+note: "version 2" Tectonic command-line interface activated
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+warning: algorithm.sty:11: 
+Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
+warning: main_v2.tex:83: Underfull \hbox (badness 1629) in paragraph at lines 82--83
+warning: main_v2.tex:85: Underfull \hbox (badness 1406) in paragraph at lines 84--85
+warning: main_v2.tex:166: Underfull \hbox (badness 5802) in paragraph at lines 165--166
+warning: main_v2.tex:186: Underfull \vbox (badness 1033) has occurred while \output is active
+warning: results_text_v2:42: Underfull \hbox (badness 4378) in paragraph at lines 41--42
+warning: results_text_v2:68: Underfull \hbox (badness 1642) in paragraph at lines 67--68
+warning: results_text_v2:68: Underfull \hbox (badness 1728) in paragraph at lines 67--68
+warning: results_text_v2:98: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: main_v2.tex:314: Underfull \hbox (badness 3323) in paragraph at lines 313--314
+warning: main_v2.tex:322: Underfull \hbox (badness 1565) in paragraph at lines 321--322
+warning: main_v2.tex:322: Underfull \hbox (badness 1783) in paragraph at lines 321--322
+warning: main_v2.tex:322: Underfull \hbox (badness 1852) in paragraph at lines 321--322
+warning: main_v2.tex:322: Underfull \hbox (badness 1371) in paragraph at lines 321--322
+note: Running BibTeX on main_v2.aux ...
+note: Rerunning TeX because bibtex was run ...
+warning: algorithm.sty:11: 
+Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
+warning: main_v2.tex:83: Underfull \hbox (badness 1629) in paragraph at lines 82--83
+warning: main_v2.tex:85: Underfull \hbox (badness 1406) in paragraph at lines 84--85
+warning: main_v2.tex:166: Underfull \hbox (badness 5802) in paragraph at lines 165--166
+warning: main_v2.tex:186: Underfull \vbox (badness 1033) has occurred while \output is active
+warning: results_text_v2:42: Underfull \hbox (badness 4378) in paragraph at lines 41--42
+warning: results_text_v2:68: Underfull \hbox (badness 1642) in paragraph at lines 67--68
+warning: results_text_v2:68: Underfull \hbox (badness 1728) in paragraph at lines 67--68
+warning: results_text_v2:98: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: main_v2.tex:314: Underfull \hbox (badness 3323) in paragraph at lines 313--314
+warning: main_v2.tex:322: Underfull \hbox (badness 1565) in paragraph at lines 321--322
+warning: main_v2.tex:322: Underfull \hbox (badness 1783) in paragraph at lines 321--322
+warning: main_v2.tex:322: Underfull \hbox (badness 1852) in paragraph at lines 321--322
+warning: main_v2.tex:322: Underfull \hbox (badness 1371) in paragraph at lines 321--322
+note: Rerunning TeX because "main_v2.out" changed ...
+warning: algorithm.sty:11: 
+Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
+warning: main_v2.tex:83: Underfull \hbox (badness 1629) in paragraph at lines 82--83
+warning: main_v2.tex:85: Underfull \hbox (badness 1406) in paragraph at lines 84--85
+warning: main_v2.tex:166: Underfull \hbox (badness 5802) in paragraph at lines 165--166
+warning: main_v2.tex:186: Underfull \vbox (badness 1033) has occurred while \output is active
+warning: results_text_v2:42: Underfull \hbox (badness 4378) in paragraph at lines 41--42
+warning: results_text_v2:68: Underfull \hbox (badness 1642) in paragraph at lines 67--68
+warning: results_text_v2:68: Underfull \hbox (badness 1728) in paragraph at lines 67--68
+warning: results_text_v2:98: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: main_v2.tex:314: Underfull \hbox (badness 3323) in paragraph at lines 313--314
+warning: main_v2.tex:322: Underfull \hbox (badness 1565) in paragraph at lines 321--322
+warning: main_v2.tex:322: Underfull \hbox (badness 1852) in paragraph at lines 321--322
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `manuscript/build_v2\main_v2.log` (19.298828125 KiB)
+note: Writing `manuscript/build_v2\main_v2.pdf` (400.4951171875 KiB)
+note: Writing `manuscript/build_v2\main_v2.blg` (385 B)
+note: Skipped writing 3 intermediate files (use --keep-intermediates to keep them)

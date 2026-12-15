@@ -1,0 +1,31 @@
+# Dataset paths and window settings
+epf:
+  markets: [NP, PJM, BE, FR, DE]
+  data_dir: ./dataset/epf
+  L: 168
+  H: 24
+  splits: [0.7, 0.1, 0.2]
+  zscore: true
+
+longterm:
+  data_dir: ./dataset/longterm
+  datasets:
+    ETTh1: {L: 336, H: [96, 720], V: 7, freq: H}
+    ETTm1: {L: 336, H: [96, 720], V: 7, freq: 15min}
+    Weather: {L: 336, H: [96, 720], V: 21, freq: 10min}
+    ECL: {L: 336, H: [96, 720], V: 321, freq: H}
+    Traffic: {L: 336, H: [96, 720], V: 862, freq: H}
+    Exchange: {L: 336, H: [96, 720], V: 8, freq: D}
+
+gifteval:
+  data_dir: ./dataset/gifteval
+  domains: [solar, metr_la, azure_vm, hospital, restaurant, fred_md, temperature_rain, kaggle_web]
+
+synthetic:
+  T: 20000
+  V: 8
+  H: 24
+  default_alpha: 1.0
+  default_spatial: lowrank
+  default_kappa_st: 0.0
+  default_delta: 0.3

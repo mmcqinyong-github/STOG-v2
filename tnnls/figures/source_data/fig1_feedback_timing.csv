@@ -1,0 +1,4 @@
+panel,forecast_origin,used_target_origin,target_complete_time,unavailable_hours_used
+a_invalid,0,0,24,23
+b_aligned,24,0,24,0
+c_dense,24,0,24,0

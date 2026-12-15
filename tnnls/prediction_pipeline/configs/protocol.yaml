@@ -1,0 +1,12 @@
+# Fair training protocol (identical to original paper)
+optimizer: adam
+lr: 1.0e-4
+weight_decay: 0.0
+loss: l2
+max_epochs: 10
+patience: 3
+batch_size: 256
+dropout: 0.1
+split: [0.7, 0.1, 0.2]
+norm: zscore_train
+widths: [128, 256, 512]

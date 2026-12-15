@@ -1,0 +1,11 @@
+test_arrived_label_is_used_at_the_current_origin (test_causal_aggregation_v2.CausalAggregationTests.test_arrived_label_is_used_at_the_current_origin) ... ok
+test_causal_persistence_has_uniform_warmup_and_delayed_winner (test_causal_aggregation_v2.CausalAggregationTests.test_causal_persistence_has_uniform_warmup_and_delayed_winner) ... ok
+test_delay_one_matches_ordinary_prequential_all_expert (test_causal_aggregation_v2.CausalAggregationTests.test_delay_one_matches_ordinary_prequential_all_expert) ... ok
+test_delay_one_matches_ordinary_prequential_two_expert (test_causal_aggregation_v2.CausalAggregationTests.test_delay_one_matches_ordinary_prequential_two_expert) ... ok
+test_delayed_aggregation_ignores_current_and_future_labels (test_causal_aggregation_v2.CausalAggregationTests.test_delayed_aggregation_ignores_current_and_future_labels) ... ok
+test_delayed_two_expert_aggregation_ignores_unarrived_labels (test_causal_aggregation_v2.CausalAggregationTests.test_delayed_two_expert_aggregation_ignores_unarrived_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.016s
+
+OK

@@ -1,0 +1,175 @@
+\subsection{Five-Seed Mean Metrics for Every Method}
+\begin{table*}[!htbp]
+\centering
+\caption{Daily protocol: five-seed mean MSE for every method (lower is better). Oracle values are ex-post references.}
+\label{tab:si-daily-test_mse}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Method & NP & PJM & BE & FR & DE \\
+\midrule
+LEAR & 27.604 & 48.605 & 215.721 & 257.277 & 132.081 \\
+Best validation & 27.604 & 48.605 & 215.721 & 257.277 & 133.252 \\
+Mean & 96.928 & 67.080 & 332.209 & 344.198 & 184.948 \\
+Median & 128.979 & 77.402 & 351.262 & 375.863 & 196.191 \\
+Static Top-$K$ & 32.384 & 50.805 & 246.163 & 238.512 & 131.375 \\
+Fixed-$K$ router & 28.489 & 48.484 & 220.785 & 233.475 & 128.150 \\
+ASOR static & 27.764 & 46.829 & 212.425 & 232.912 & 130.005 \\
+ASOR online & 27.764 & 46.829 & 212.425 & 232.912 & 131.008 \\
+Hedge & 27.611 & 48.940 & 215.796 & 260.750 & 136.172 \\
+Fixed Share & 28.517 & 53.308 & 206.789 & 233.984 & 135.156 \\
+Persistence & 34.978 & 64.831 & 222.279 & 261.735 & 156.395 \\
+TimeFuse-lite & 56.618 & 57.231 & 257.045 & 323.999 & 188.232 \\
+Oracle (ex post) & 17.852 & 27.889 & 165.432 & 189.477 & 78.766 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[!htbp]
+\centering
+\caption{Daily protocol: five-seed mean MAE for every method (lower is better). Oracle values are ex-post references.}
+\label{tab:si-daily-test_mae}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Method & NP & PJM & BE & FR & DE \\
+\midrule
+LEAR & 3.000 & 4.637 & 6.755 & 5.931 & 7.429 \\
+Best validation & 3.000 & 4.637 & 6.755 & 5.931 & 7.385 \\
+Mean & 7.503 & 5.324 & 8.913 & 8.118 & 8.520 \\
+Median & 8.567 & 5.613 & 9.095 & 8.407 & 8.780 \\
+Static Top-$K$ & 3.671 & 4.659 & 7.094 & 5.501 & 7.289 \\
+Fixed-$K$ router & 3.255 & 4.542 & 6.552 & 5.441 & 7.188 \\
+ASOR static & 3.141 & 4.466 & 6.406 & 5.427 & 7.224 \\
+ASOR online & 3.141 & 4.466 & 6.406 & 5.427 & 7.258 \\
+Hedge & 2.993 & 4.638 & 6.808 & 5.959 & 7.505 \\
+Fixed Share & 3.006 & 4.669 & 6.130 & 5.637 & 7.329 \\
+Persistence & 3.372 & 5.029 & 6.710 & 6.041 & 7.965 \\
+TimeFuse-lite & 5.148 & 4.655 & 7.392 & 6.902 & 8.280 \\
+Oracle (ex post) & 2.222 & 3.213 & 4.918 & 4.165 & 5.294 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[!htbp]
+\centering
+\caption{Hourly-delayed protocol: five-seed mean MSE for every method (lower is better). Oracle values are ex-post references.}
+\label{tab:si-hourly_delayed-test_mse}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Method & NP & PJM & BE & FR & DE \\
+\midrule
+LEAR & 24.866 & 47.115 & 213.688 & 224.809 & 124.765 \\
+Best validation & 24.866 & 47.115 & 213.688 & 224.809 & 127.799 \\
+Mean & 96.953 & 67.167 & 336.652 & 353.857 & 182.898 \\
+Median & 129.159 & 77.034 & 355.477 & 379.722 & 194.374 \\
+Static Top-$K$ & 25.915 & 44.611 & 226.746 & 238.790 & 120.806 \\
+Fixed-$K$ router & 26.610 & 43.641 & 228.144 & 237.528 & 122.112 \\
+ASOR static & 25.659 & 44.395 & 216.512 & 232.807 & 124.510 \\
+ASOR online & 25.659 & 44.395 & 216.512 & 232.807 & 124.510 \\
+Hedge & 24.986 & 50.763 & 208.547 & 224.959 & 126.209 \\
+Fixed Share & 31.457 & 51.336 & 205.792 & 249.335 & 138.244 \\
+Persistence & 32.389 & 57.516 & 225.280 & 260.491 & 145.628 \\
+TimeFuse-lite & 57.003 & 51.518 & 262.962 & 319.669 & 184.061 \\
+Oracle (ex post) & 16.912 & 27.038 & 166.388 & 186.580 & 77.308 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[!htbp]
+\centering
+\caption{Hourly-delayed protocol: five-seed mean MAE for every method (lower is better). Oracle values are ex-post references.}
+\label{tab:si-hourly_delayed-test_mae}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Method & NP & PJM & BE & FR & DE \\
+\midrule
+LEAR & 2.844 & 4.550 & 6.599 & 5.552 & 7.184 \\
+Best validation & 2.844 & 4.550 & 6.599 & 5.552 & 7.257 \\
+Mean & 7.510 & 5.324 & 8.987 & 8.217 & 8.505 \\
+Median & 8.569 & 5.605 & 9.184 & 8.436 & 8.763 \\
+Static Top-$K$ & 2.969 & 4.407 & 6.801 & 5.571 & 7.002 \\
+Fixed-$K$ router & 3.120 & 4.353 & 6.664 & 5.406 & 7.057 \\
+ASOR static & 3.002 & 4.339 & 6.425 & 5.324 & 7.107 \\
+ASOR online & 3.002 & 4.339 & 6.425 & 5.324 & 7.107 \\
+Hedge & 2.848 & 4.640 & 6.569 & 5.560 & 7.218 \\
+Fixed Share & 3.273 & 4.534 & 6.091 & 5.423 & 7.523 \\
+Persistence & 3.258 & 4.905 & 6.707 & 5.871 & 7.858 \\
+TimeFuse-lite & 5.132 & 4.512 & 7.519 & 6.888 & 8.163 \\
+Oracle (ex post) & 2.168 & 3.165 & 4.890 & 4.134 & 5.240 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Key Paired Moving-Block Intervals}
+Intervals are raw MSE differences; negative values favor the first method. The full set of 110 comparisons is supplied as machine-readable source data.
+
+\begin{longtable}{lllrrr}
+\caption{Paired 95\% moving-block bootstrap intervals for the central comparisons.}\label{tab:si-intervals}\\
+\toprule
+Protocol & Market & Comparison & $\Delta$ & Low & High \\
+\midrule
+\endfirsthead
+\toprule
+Protocol & Market & Comparison & $\Delta$ & Low & High \\
+\midrule
+\endhead
+daily & NP & Fixed Share$-$LEAR & 0.913 & -0.160 & 2.307 \\
+daily & NP & ASOR static$-$LEAR & 0.161 & -1.069 & 1.322 \\
+daily & NP & ASOR online$-$ASOR static & 0.000 & 0.000 & 0.000 \\
+daily & PJM & Fixed Share$-$LEAR & 4.704 & 0.673 & 10.439 \\
+daily & PJM & ASOR static$-$LEAR & -1.775 & -3.363 & -0.344 \\
+daily & PJM & ASOR online$-$ASOR static & 0.000 & 0.000 & 0.000 \\
+daily & BE & Fixed Share$-$LEAR & -8.931 & -20.190 & 8.134 \\
+daily & BE & ASOR static$-$LEAR & -3.295 & -11.456 & 10.863 \\
+daily & BE & ASOR online$-$ASOR static & 0.000 & 0.000 & 0.000 \\
+daily & FR & Fixed Share$-$LEAR & -23.293 & -108.343 & 31.966 \\
+daily & FR & ASOR static$-$LEAR & -24.365 & -60.024 & -3.198 \\
+daily & FR & ASOR online$-$ASOR static & 0.000 & 0.000 & 0.000 \\
+daily & DE & Fixed Share$-$LEAR & 3.075 & -3.959 & 10.984 \\
+daily & DE & ASOR static$-$LEAR & -2.076 & -12.585 & 11.560 \\
+daily & DE & ASOR online$-$ASOR static & 1.003 & -0.015 & 2.572 \\
+hourly-delayed & NP & Fixed Share$-$LEAR & 6.591 & 4.395 & 9.160 \\
+hourly-delayed & NP & ASOR static$-$LEAR & 0.793 & -0.079 & 1.755 \\
+hourly-delayed & NP & ASOR online$-$ASOR static & 0.000 & 0.000 & 0.000 \\
+hourly-delayed & PJM & Fixed Share$-$LEAR & 4.221 & -0.526 & 11.765 \\
+hourly-delayed & PJM & ASOR static$-$LEAR & -2.720 & -4.034 & -1.569 \\
+hourly-delayed & PJM & ASOR online$-$ASOR static & 0.000 & 0.000 & 0.000 \\
+hourly-delayed & BE & Fixed Share$-$LEAR & -7.897 & -12.942 & 1.827 \\
+hourly-delayed & BE & ASOR static$-$LEAR & 2.824 & -5.518 & 17.856 \\
+hourly-delayed & BE & ASOR online$-$ASOR static & 0.000 & 0.000 & 0.000 \\
+hourly-delayed & FR & Fixed Share$-$LEAR & 24.525 & -2.469 & 65.431 \\
+hourly-delayed & FR & ASOR static$-$LEAR & 7.998 & -4.276 & 28.021 \\
+hourly-delayed & FR & ASOR online$-$ASOR static & 0.000 & 0.000 & 0.000 \\
+hourly-delayed & DE & Fixed Share$-$LEAR & 13.479 & 5.337 & 22.262 \\
+hourly-delayed & DE & ASOR static$-$LEAR & -0.256 & -9.118 & 12.599 \\
+hourly-delayed & DE & ASOR online$-$ASOR static & 0.000 & 0.000 & 0.000 \\
+\bottomrule
+\end{longtable}
+
+\subsection{Aggregation Diagnostics}
+
+\begin{table}[!htbp]
+\centering
+\caption{Complete concentration and switching diagnostics.}
+\label{tab:si-diagnostics}
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Protocol & Market & $N_{eff}$ & Max weight & Leader switch & LEAR leader & Persistence agree \\
+\midrule
+daily & NP & 2.131 & 0.804 & 4.47\% & 88.37\% & 48.78\% \\
+daily & PJM & 2.006 & 0.794 & 40.55\% & 57.10\% & 63.36\% \\
+daily & BE & 3.221 & 0.557 & 8.99\% & 46.16\% & 33.93\% \\
+daily & FR & 2.244 & 0.718 & 3.00\% & 89.33\% & 30.39\% \\
+daily & DE & 2.406 & 0.683 & 15.30\% & 42.11\% & 25.98\% \\
+hourly-delayed & NP & 3.647 & 0.627 & 3.81\% & 53.00\% & 62.88\% \\
+hourly-delayed & PJM & 2.989 & 0.616 & 3.11\% & 39.83\% & 34.04\% \\
+hourly-delayed & BE & 2.981 & 0.581 & 0.79\% & 34.96\% & 35.16\% \\
+hourly-delayed & FR & 2.150 & 0.712 & 1.23\% & 39.17\% & 38.14\% \\
+hourly-delayed & DE & 2.516 & 0.662 & 3.41\% & 29.86\% & 28.44\% \\
+\bottomrule
+\end{tabular}
+\end{table}

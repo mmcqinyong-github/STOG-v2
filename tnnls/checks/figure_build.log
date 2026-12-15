@@ -1,0 +1,17 @@
+{
+  "source": "C:\\paper-STOG\\TNNLS\\experiments\\results\\causal_protocols",
+  "figures": [
+    "fig1_feedback_timing",
+    "fig2_daily_routing",
+    "fig3_protocol_shift",
+    "fig4_aggregation_diagnostics"
+  ],
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "png_dpi": 400,
+  "color_palette": "Okabe-Ito-derived colorblind-safe palette",
+  "empirical_values_entered_manually": false
+}

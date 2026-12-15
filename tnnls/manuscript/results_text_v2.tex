@@ -1,0 +1,100 @@
+\subsection{Daily Feedback: Conditional Routing Helps, but Not Everywhere}
+Table~\ref{tab:daily-main} reports five-seed mean MSE under the primary protocol, and Fig.~\ref{fig:daily-routing} shows the corresponding market-level differences relative to LEAR. The static router improves over LEAR on 4 of five markets. Averaging relative errors within market and seed gives a 3.13\% reduction; this is a descriptive cross-market summary, not an interval over independent domains. The relative MSE changes are $-9.47\%$ on FR and $-3.65\%$ on PJM (negative values indicate lower MSE than LEAR), with respective paired 95\% moving-block intervals of $[-60.024,-3.198]$ and $[-3.363,-0.344]$ in raw MSE units. The NP, BE, and DE intervals include zero. Thus, the evidence supports market-conditional value rather than uniform superiority. Across seeds, the validation-selected anchor is LEAR in NP, PJM, BE, and FR and the Autoformer expert M47 in DE; the static router is therefore a gated refinement of LEAR in four markets.
+
+\begin{table*}[t]
+\centering
+\caption{Primary daily protocol: MSE averaged over five seeds (lower is better). Bold marks the best method shown in each column; the oracle and the remaining implementable methods are reported in the supplementary tables. ASOR static and ASOR online denote the static anchored sparse-output router and its delayed two-expert variant in Section~IV-C.}
+\label{tab:daily-main}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Method & NP & PJM & BE & FR & DE \\
+\midrule
+LEAR & \textbf{27.604} & 48.605 & 215.721 & 257.277 & 132.081 \\
+Fixed-$K$ router & 28.489 & 48.484 & 220.785 & 233.475 & \textbf{128.150} \\
+ASOR static & 27.764 & \textbf{46.829} & 212.425 & \textbf{232.912} & 130.005 \\
+ASOR online & 27.764 & \textbf{46.829} & 212.425 & \textbf{232.912} & 131.008 \\
+Hedge & 27.611 & 48.940 & 215.796 & 260.750 & 136.172 \\
+Fixed Share & 28.517 & 53.308 & \textbf{206.789} & 233.984 & 135.156 \\
+Persistence & 34.978 & 64.831 & 222.279 & 261.735 & 156.395 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{../figures/fig2_daily_routing.pdf}
+\caption{Daily-origin performance relative to LEAR. Negative values indicate lower MSE. Points show five-seed means for four representative implementable methods; intervals are paired 95\% moving-block bootstrap intervals for the raw difference, divided by LEAR MSE. The five markets are related tasks, not independent domain replicates; all twelve implementable methods are reported in the supplementary tables.}
+\label{fig:daily-routing}
+\end{figure*}
+
+Fixed Share is best on BE and close to the best methods on FR, but it is worse than LEAR on NP, PJM, and DE. Its mean within-market relative change is therefore only +0.42\%. Persistence is worse than LEAR on every daily market and by 16.66\% in the mean relative measure. The uniform mean and median are substantially worse (+83.39\% and +116.79\% in the mean relative measure, respectively), showing that the useful signal is not heterogeneity alone. The best method changes by market: Fixed Share on BE, the fixed-$K$ router on DE, static ASOR on FR and PJM, and LEAR on NP. This heterogeneity is the central empirical result, not an inconvenience to be averaged away.
+
+\subsection{Feedback Adds Little After Static Routing}
+The anchored online stage is identical to static routing in 46 of 50 market--seed--protocol configurations. The pure static router ($\eta=0$ with initial router weight one) is selected on validation in 46 configurations. All hourly-delayed configurations leave the static router unchanged. The only non-identical market is daily DE, where four of five seeds change and online adaptation increases mean MSE from 130.005 to 131.008; its paired interval $[-0.015,2.572]$ includes zero. Hence, the experiment does not support a second adaptation layer after contextual routing.
+
+This neutrality is a selected result, not an implementation failure. The search includes nonzero learning rates and four initial weights, and all choices are based on validation performance under the corresponding delay. It is also narrower than a claim that online learning never helps: base forecasters are frozen, and representation-level adaptation is outside the estimand.
+
+\subsection{Hourly Origins With a Full-Day Label Delay Change the Ranking}
+Under hourly origins, the complete outcome arrives 24 origins late; Fig.~\ref{fig:protocol-shift} contrasts the daily and hourly-delayed rankings. Static ASOR now improves on 2 of five markets, and its mean relative MSE changes from $-3.13\%$ under daily origins to $+0.419\%$. Fixed Share changes from $+0.424\%$ to $+10.70\%$ relative to LEAR. These are protocol contrasts, not a controlled estimate of delay alone, because origin spacing and target overlap also change.
+
+The market pattern remains consequential. Hourly static ASOR improves PJM by 5.77\% with paired interval $[-4.034,-1.569]$, changes DE by $-0.20\%$ with an interval spanning zero, and degrades NP, BE, and FR. Hourly Fixed Share improves BE by 3.70\% while its NP and DE intervals lie above zero. Last-winner persistence is again worse than LEAR on all five markets. The ex-post oracle remains 30.36\% below LEAR in mean relative MSE, quantifying information headroom that no feedback-causal rule is shown to capture.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{../figures/fig3_protocol_shift.pdf}
+\caption{Protocol sensitivity. Each line joins the daily and hourly-delayed mean MSE of one market--method cell, normalized by LEAR within protocol. The contrast includes both feedback delay and origin spacing; it must not be interpreted as an isolated causal effect of delay.}
+\label{fig:protocol-shift}
+\end{figure*}
+
+\subsection{Weight Concentration Explains Why Hard-Selection Controls Matter}
+Fixed Share rarely spreads weight widely: its mean effective expert count is 2.01--3.22 across daily markets despite a pool of 21, and its mean maximum weight is 0.557--0.804. Daily persistence changes its selected expert at 62.7--84.8\% of adjacent origins, whereas the Fixed Share leader changes at 3.0--40.6\%. LEAR is the Fixed Share leader on 88.4\% of NP origins and 89.3\% of FR origins. The leader agrees with the last realized winner on only 26.0--63.4\% of daily origins, depending on market (Fig.~\ref{fig:aggregation-diagnostics}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{../figures/fig4_aggregation_diagnostics.pdf}
+\caption{Aggregation diagnostics under the daily protocol. Effective expert count is the inverse participation ratio; switching is measured after warmup. Panel (c) compares adjacent-origin switch rates of the Fixed Share leader and the last realized winner. Concentration and leader persistence distinguish smooth probability sharing from repeatedly selecting the previous winner.}
+\label{fig:aggregation-diagnostics}
+\end{figure*}
+
+These diagnostics motivate keeping both LEAR and persistence as comparators. Fixed Share does not merely copy the previous winner, but it often concentrates on a persistent leader. Its advantage over LEAR on BE and FR therefore cannot be attributed to rapid tracking alone. Conversely, its hourly degradation is consistent with feedback that is too old for frequent winner replacement, though the present design does not identify a unique causal mechanism.
+
+\subsection{Cross-Domain Check on Non-Price Series}
+Electricity prices are one volatile domain, so both protocols were repeated on three public series from the long-horizon forecasting archive~\cite{zhou2021informer,wu2021autoformer}: ETTm1 (15-minute oil temperature), Weather (10-minute air temperature), and Traffic (hourly road occupancy). Each series is univariate, split chronologically 60/10/30, and scaled with training statistics only. A single channel supports only seven frozen experts---last value, seasonal naive at the dominant period, ridge autoregression, 15-neighbour $k$-NN, random forest, extra trees, and a two-layer MLP---with the same $L=168$ and $H=24$. Block-aligned origins use stride 24 and a one-origin delay; dense-delayed origins use stride one and a 24-origin delay. Anchors, router settings, gate amplitudes, and weighting rates are selected on validation origins under the same stride and delay as the protocol being tested. The three series contribute 864 and 20{,}713 (ETTm1), 651 and 15{,}619 (Weather), and 212 and 5{,}073 (Traffic) test origins under the two protocols.
+
+Table~\ref{tab:cross-domain} and Fig.~\ref{fig:cross-domain} give the outcome. In all 30 series--protocol--seed configurations, validation closes the gate (amplitude zero), so static ASOR coincides with the validation-selected anchor. The daily routing gain of the price markets does not transfer: on ETTm1 the anchor is RidgeAR and static ASOR reproduces it exactly, whereas on Traffic (both protocols) and on block-aligned Weather (three of five seeds) validation selects the MLP. On the test segment that choice is costly: static ASOR exceeds RidgeAR by $+6.70\%$ $[1.24, 11.83]$ on Traffic and $+18.79\%$ $[10.75, 27.55]$ on Weather. Under dense-delayed origins the Weather anchor reverts to RidgeAR in every seed. We treat this as a negative external-validity result for the anchored router rather than retuning the pool after inspection.
+
+Timing sensitivity, unlike the router gain, appears in every series. Relative to RidgeAR, Fixed Share changes test MSE by $+7.02\%$ and $+13.24\%$ on ETTm1, $-0.47\%$ and $+20.77\%$ on Weather, and $+1.75\%$ and $+38.40\%$ on Traffic under block-aligned and dense-delayed origins. Every dense-delayed Fixed Share interval lies above zero ($[7.19, 21.22]$ ETTm1; $[11.23, 30.94]$ Weather; $[10.49, 79.90]$ Traffic), whereas under block-aligned origins only ETTm1 excludes zero ($[2.84, 11.29]$). Hedge beats RidgeAR only on block-aligned Traffic ($-5.34\%$); under dense-delayed origins its change lies between $+0.08\%$ and $+1.01\%$. The anchored online stage again never alters the static router (30 of 30 configurations). The uniform mean is worse than RidgeAR throughout, and the ex-post oracle lies between $-64\%$ and $-34\%$ relative to RidgeAR. Which simple rule is best remains series-specific: static Top-$K$ beats RidgeAR on Traffic ($-10.80\%$ and $-11.95\%$) but is 28.59\% and 22.53\% worse on ETTm1. What transfers is the ranking change between feedback cadences, not a universal winner.
+
+\begin{table*}[t]
+\centering
+\caption{Test MSE (five-seed mean, lower is better) on three non-price series. RidgeAR is the reference method of Fig.~\ref{fig:cross-domain}. Static Top-$K$ and the remaining rules use the same definitions as in the price experiments; best validation denotes the anchor selected from validation errors, which also equals static ASOR because the gate amplitude is zero in every configuration.}
+\label{tab:cross-domain}
+\small
+\begin{tabular}{llrrrrrrr}
+\toprule
+Dataset & Protocol & RidgeAR & Mean & Best validation & Static Top-$K$ & Fixed Share & Hedge & Oracle \\
+\midrule
+ETTm1 & Block-aligned & 0.0137 & 0.0182 & 0.0137 & 0.0176 & 0.0147 & 0.0138 & 0.0077 \\
+ & Dense-delayed & 0.0149 & 0.0190 & 0.0149 & 0.0182 & 0.0168 & 0.0149 & 0.0081 \\
+\midrule
+Weather & Block-aligned & 0.0212 & 0.0280 & 0.0252 & 0.0216 & 0.0211 & 0.0216 & 0.0075 \\
+ & Dense-delayed & 0.0213 & 0.0292 & 0.0213 & 0.0222 & 0.0258 & 0.0215 & 0.0080 \\
+\midrule
+Traffic & Block-aligned & 0.1344 & 0.2396 & 0.1434 & 0.1199 & 0.1368 & 0.1272 & 0.0884 \\
+ & Dense-delayed & 0.1362 & 0.3008 & 0.1463 & 0.1199 & 0.1885 & 0.1376 & 0.0877 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{../figures/fig5_cross_domain.pdf}
+\caption{Cross-domain check on three non-price series. Points are five-seed mean MSE differences relative to RidgeAR under block-aligned (a) and dense-delayed (b) origins; bars are paired 95\% moving-block bootstrap intervals. Static ASOR coincides with the validation-selected anchor because the gate amplitude is zero in all 30 configurations; it therefore also reflects the choice of anchor. Fixed Share is worse under dense-delayed origins in every series.}
+\label{fig:cross-domain}
+\end{figure*}
+
+The main experiments freeze the expert pool, so the neutrality of the online stage could reflect that choice rather than feedback timing. A separate diagnostic therefore replaced the pool with one multi-output ridge autoregression and updated its parameter matrix by a projected stochastic-gradient step per arrived label block, with the ridge penalty and learning rate selected on validation origins under the same stride and delay (rates $10^{-5}$ to $10^{-2}$). Relative to the frozen ridge, the test MSE changes by -0.18\% and -0.51\% on ETTm1, within 0.03\% on Weather, and by -9.68\% and -12.62\% on Traffic under block-aligned and dense-delayed origins. Validation chooses the smallest rate on ETTm1 and Weather under both protocols, and $10^{-2}$ or $10^{-3}$ on Traffic. Parameter adaptation can therefore produce a sizeable gain that survives a 24-origin feedback delay, but only where validation prefers a non-minimal rate. The frozen-pool null concerns reweighting existing forecasts, not adaptive representations; one linear backbone on three series cannot settle the broader comparison either way.
+
+\subsection{Formal Guarantee and Empirical Boundary}
+The verified inequality concerns cumulative bounded transformed loss against one fixed expert. It is compatible with a method losing to LEAR in raw MSE, with Fixed Share behaving unlike a static comparator, and with a large oracle gap. In particular, the all-expert implementation does not clip scaled squared errors to one. We therefore make no numerical regret claim from the test MSE tables. The proof's role is to make the boundary of the online-learning statement explicit and machine-checkable, not to certify predictive accuracy.

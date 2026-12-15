@@ -1,0 +1,274 @@
+% [v2] Supplementary Material v2; v1 is preserved verbatim in supplement.tex and versions/TNNLS-v1-archive/.
+\documentclass[10pt,twocolumn]{article}
+\usepackage[letterpaper,margin=0.68in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,longtable,tabularx,array,multirow}
+\usepackage{graphicx,xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{lemma}{Lemma}
+\newtheorem{theorem}{Theorem}
+\newtheorem{remark}{Remark}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\by}{\mathbf{y}}
+\newcommand{\bx}{\mathbf{x}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\bphi}{\boldsymbol{\phi}}
+\setlength{\columnsep}{18pt}
+\title{Supplementary Information for\\\emph{Timing Changes the Winner: A Feedback-Causal Evaluation of Adaptive Forecast Mixtures}}
+\author{Yong Qin and Xuwen Qin}
+\date{Supplementary Material (v2)}
+\begin{document}
+\maketitle
+
+\tableofcontents
+
+\section{Protocol Ledger and Version Correction}
+\subsection{Why the Earlier Online Numbers Were Withdrawn}
+The cached tensors contain hourly rolling forecast origins, each with 24 target hours. In the earlier abstract prequential implementation, the complete target from origin $t$ was used immediately after predicting origin $t$ and before predicting origin $t+1$. At that later origin, only the first target hour of block $t$ could have arrived in physical time. The update therefore used 23 future hourly labels. This criticism applies to online weight updates, not to the static experts or static router, which do not consume test targets.
+
+The affected Fixed Share, Hedge, anchored-online, and persistence metrics are retained only as abstract diagnostics in the project history. They are excluded from the abstract, contribution statements, deployment conclusions, and method selection. No hyperparameter was added after inspecting the corrected test metrics. The new daily and hourly-delayed protocols were evaluated in one shared static pass for every market--seed block, and all methods were written before analysis.
+
+\subsection{Primary Protocol}
+Daily test origins are $\cT_{\mathrm{daily}}=\{0,24,48,\ldots\}$ within the existing chronological test split. There are 436 origins per market, each with 24 nonoverlapping target hours. At daily origin $t$, the target from $t-1$ is the most recent complete block used by the update. Validation uses daily origins and delay one. The primary endpoint is MSE over all origins and target hours, averaged over five seeds. MAE is secondary.
+
+\subsection{Hourly Sensitivity Protocol}
+Hourly test origins are $\cT_{\mathrm{hourly}}=\{0,1,\ldots,10445\}$. At origin $t$, the newest eligible complete target is from origin $t-24$. Targets from origins $t-23$ through $t$ are not fully observed and are not used. No online rule updates during the first 24 origins: the all-expert rules and persistence use uniform weights, and the two-expert arm uses its initial prior. Validation uses the same 24-origin delay. This protocol preserves intra-day revision frequency but contains overlapping targets; it is not a sample of 10{,}446 independent forecasting tasks.
+
+\subsection{Acceptance Checks}
+The result table must contain 650 rows: 2 protocols $\times$ 5 markets $\times$ 5 seeds $\times$ 13 methods, including the oracle (12 implementable methods and one ex-post reference). There must be 50 configuration records and 50 compressed per-origin blocks. Each block must contain 436 daily or 10{,}446 hourly origins and 24 target hours. All MSE and MAE entries must be finite and nonnegative. Saved per-origin arrays must reconstruct the exported metrics within floating-point tolerance. Target vectors must align across seeds. The analysis stops if any check fails.
+
+\section{Expert Pool and Information Sets}
+\begin{table*}[t]
+\centering
+\caption{Expert identifiers and functional families. Custom identifiers refer to implementations in the archived project, not to separate published methods.}
+\label{tab:experts}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.42\textwidth}X}
+\toprule
+Family & Identifiers and names & Computational role in the pool \\
+\midrule
+Linear & M52 DLinear; M03 RLinear & Level/difference mapping and reversible normalization \\
+Frequency domain & M01 FITS; M117 FreTS & Fourier response and frequency-domain mixing \\
+Attention & M50 PatchTST; M55 TFT; M63 iTransformer & Patch, temporal, and variable attention \\
+State space/recurrent & M14 MambaSSM; M31 xLSTM; N01 FlowStateMorph & Selective recurrence and functional-basis decoding \\
+Convolution & M17 ModernTCN & Large-kernel temporal convolution \\
+Decomposition/\allowbreak basis & M47 Autoformer; M18 TimeMixer; N07 NBEATSx & Trend--seasonal decomposition and basis expansion \\
+Graph & M89 DRFN & Static--dynamic relational mapping \\
+Robust hybrid & M233 QuantMo; M220 SilentAccum & Robust moments, differencing, and gating \\
+Periodic/statistical & N08 CycleNet; N10 MSTLResid; MSTL; LEAR & Explicit periodicity, decomposition, regularized autoregression \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+All experts receive the same 168-hour context and issue a 24-hour prediction. The validation-selected anchor is LEAR in NP, PJM, BE, and FR and M47 (Autoformer) in DE, identically across seeds. The two exogenous forecast channels are supplied to the base models according to the inherited common data pipeline. The router itself uses only the current price-channel window statistics listed below, the cached expert predictions, and stored validation errors. No exogenous variable enters the five-dimensional router feature vector directly. This distinction prevents the phrase ``same information set'' from being misread as identical internal architectures.
+
+LEAR uses 168 price lags and day-of-week/hour-of-day indicators. Its regularization parameter is selected from $\{1,10,100,1000,10000\}$ on validation MSE. The MSTL-based expert uses trailing 672-hour information and daily/weekly components under the inherited implementation. Neural experts share width 256, dropout 0.1, Adam learning rate $10^{-4}$, batch size 256, at most 10 epochs, and validation early stopping with patience three. This equal budget supports controlled aggregation comparisons; it is not a claim that every base architecture was individually optimized.
+
+\section{Exact Feature Definitions}
+For a centered price window $x_1,\ldots,x_L$ with $L=168$, let $P_k$ be its periodogram at Fourier frequency $f_k$, excluding the zero-frequency term. Let $r_j$ be the biased sample autocorrelation at lag $j$, $m_q$ the $q$th central moment, and $\widehat\beta_1$ sample skewness. The router consumes
+\[
+\bphi(x)=(\widehat s,\widehat\kappa,\widehat\gamma,\widehat\delta,\widehat q),
+\]
+where
+\begin{align}
+\widehat s&=\frac{\sum_k(f_k^*-\overline{f^*})\log(P_k+10^{-12})}
+{\sum_k(f_k^*-\overline{f^*})^2+10^{-12}},\nonumber\\
+f_k^*&=\log(f_k+10^{-12}),\\
+\widehat\kappa&=\frac{\lambda_{\max}(T_{12})}{\max(\lambda_{\min}(T_{12}),10^{-8})},\\
+\widehat\gamma&=\frac{m_4}{m_2^2}-3,\\
+BC&=\frac{\widehat\beta_1^2+1}{\max(\widehat\gamma+3,10^{-3})},\qquad
+\widehat\delta=1-\operatorname{clip}\!\left(\frac{BC}{5/9},0,1\right),\\
+\widehat q&=\frac{\sum_{k\in\mathcal B_{24}}P_k}{\sum_{k\geq1}P_k+10^{-12}}.
+\end{align}
+Here $T_{12}$ is the Toeplitz matrix with $(T_{12})_{ab}=r_{|a-b|}$, and $\mathcal B_{24}$ contains the 24-hour bin, its immediate neighbors, and the first harmonic. The periodogram slope $\widehat s$ is used with its sign; no absolute value or sign flip is applied. All five features are standardized with training-window means and standard deviations.
+
+These statistics are heuristic descriptors. They do not establish stationarity, a linear time-invariant forecaster, a true regime label, or an irreducible-noise decomposition. The earlier broad spectral-operator propositions are therefore not used in the present analysis.
+
+\section{Complete Hyperparameter Grid}
+\begin{table}[h]
+\centering
+\caption{Frozen validation-only search spaces. The stand-alone fixed-$K$ router sets $K=3$ and $\tau=1$ and searches only $\lambda$; the anchored router searches the full grid.}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}p{0.30\columnwidth}X}
+\toprule
+Component & Values \\
+\midrule
+Conditional score prior $\lambda$ & $\{0,0.5,1,2\}$ (anchored router); $\{0,0.25,0.5,1,1.5,2,3\}$ (fixed-$K$) \\
+Sparse router $K$ (anchored) & $\{1,3,5\}$ \\
+Softmax temperature $\tau$ (anchored) & $\{0.5,1\}$ \\
+Anchor amplitude $A$ & $\{0,0.25,0.5,0.75,1\}$ \\
+Anchor threshold $\delta$ & $\{-0.5,0,0.5\}$ \\
+Static Top-$K$ & $\{1,2,3,5,10,21\}$ \\
+Online rate $\eta$ & $\{0.1,1,10,100\}$ for Hedge/Fixed Share \\
+Fixed Share $\alpha$ & $\{0.01,0.1\}$ \\
+Anchored online rate & $\{0,1,5,10,20\}$ \\
+Initial router weight & $\{0.25,0.5,0.75,1\}$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The loss scale for all-expert aggregation is the median per-origin validation MSE of the anchor (the best validation expert), computed separately for each protocol and market--seed unit. The same scale enters $b=\ell^{\mathrm{raw}}/(\ell^{\mathrm{raw}}+c)$ in the anchored two-expert variant. No scale or normalization statistic is estimated from the test targets.
+
+TimeFuse-lite is a linear-softmax output fusor with chronological early stopping. It was fitted without online test labels in the earlier static comparison and is evaluated here at identical origins. It does not include the complete TimeFuse training strategy, pooled datasets, model collection, or official evaluation protocol.
+
+\section{Formal Proof and Machine-Checked Scope}
+\subsection{Exponential Majorant}
+For every $x\geq0$,
+\begin{equation}
+e^{-x}\leq1-x+x^2.
+\label{eq:majorant}
+\end{equation}
+For $0\leq x\leq1$, this follows from a standard bound on the exponential remainder. For $x>1$, $e^{-x}<1/2$ and $1-x+x^2\geq1/2$; the two cases establish \eqref{eq:majorant}.
+
+\subsection{Posterior Identities}
+Given positive prior $\pi_0$ summing to one, define
+\begin{align}
+C_t(i)&=\sum_{s<t}u_{s,i},\nonumber\\
+Z_t&=\sum_i\pi_{0,i}e^{-\eta C_t(i)},\nonumber\\
+\pi_{t,i}&=\frac{\pi_{0,i}e^{-\eta C_t(i)}}{Z_t}.
+\end{align}
+Then $Z_t>0$, $\pi_{t,i}>0$, $\sum_i\pi_{t,i}=1$, and
+\[
+\sum_i\pi_{t,i}e^{-\eta u_{t,i}}=\frac{Z_{t+1}}{Z_t}.
+\]
+Substituting $u_{t,i}\in[0,1]$ into \eqref{eq:majorant} gives
+\[
+\frac{Z_{t+1}}{Z_t}\leq1-\eta\sum_i\pi_{t,i}u_{t,i}+\eta^2.
+\]
+Since $\log z\leq z-1$ for $z>0$,
+\[
+\sum_i\pi_{t,i}u_{t,i}\leq-\frac{\log Z_{t+1}-\log Z_t}{\eta}+\eta.
+\]
+Summing over $t<T$ yields
+\[
+\sum_{t<T}\sum_i\pi_{t,i}u_{t,i}
+\leq-\frac{\log Z_T}{\eta}+T\eta.
+\]
+Finally, $Z_T\geq\pi_{0,j}e^{-\eta C_T(j)}$ and $Z_0=1$ imply
+\[
+\boxed{\sum_{t<T}\sum_i\pi_{t,i}u_{t,i}
+\leq C_T(j)+\frac{-\log\pi_{0,j}}{\eta}+T\eta.}
+\]
+For $\pi_{0,j}=1/E$, the prior term is $\log E/\eta$.
+
+\subsection{Lean 4 Artifact Map}
+\begin{center}
+\begin{tabularx}{\columnwidth}{>{\ttfamily\raggedright\arraybackslash}p{0.42\columnwidth}X}
+\toprule
+\normalfont Declaration & Content \\
+\midrule
+exp\_neg\_le\_quadratic & Nonnegative-axis quadratic majorant \\
+one\_step\_log\_bound & One-round potential inequality \\
+normalizer\_posterior & Ratio of successive total weights \\
+exponential\_\allowbreak weights\_\allowbreak regret & Arbitrary positive-prior static bound \\
+uniform\_\allowbreak exponential\_\allowbreak weights\_\allowbreak regret & Uniform-prior specialization \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The five declarations are compiled and audited with \texttt{\#print axioms}. The output is exactly \texttt{[propext, Classical.choice, Quot.sound]} for each, with no \texttt{sorryAx}. This establishes machine-checking of the stated proof, not empirical superiority or broader theoretical coverage.
+
+\subsection{Applicability Matrix}
+\begin{table}[h]
+\centering
+\caption{Relationship between the formal theorem and empirical rules.}
+\small
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}p{0.27\columnwidth}>{\raggedright\arraybackslash}p{0.29\columnwidth}X}
+\toprule
+Rule/claim & Status & Reason \\
+\midrule
+Anchored two-expert transformed loss & Covered algebraically after arrival-order reindexing & $b\in[0,1)$ and exponential posterior match; raw-MSE meaning is separate \\
+All-expert Hedge on scaled squared error & Not covered as a raw-loss theorem & $\ell/c$ is not guaranteed to be at most one \\
+Fixed Share tracking regret & Not proved & The theorem has no sharing term or switching comparator \\
+Per-origin oracle gap & Not proved & The oracle uses unavailable current targets and switches experts \\
+Daily or hourly deployment accuracy & Not proved by the theorem & Accuracy is empirical and protocol dependent \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Statistical Details}
+For a market and comparison $A-B$, let $d_{t,r}=SE_{t,r}^{A}-SE_{t,r}^{B}$ for origin $t$ and seed $r$. Seeds are paired at each origin. A moving-block bootstrap samples blocks of seven daily origins or 168 hourly origins with replacement. The last partial block is retained with its own start range. There are 10{,}000 draws; each replicate uses the same resampled origins for all five seeds and yields a seed-averaged mean difference. The reported endpoints are the 2.5th and 97.5th percentiles across replicates.
+
+All experiments were run on an Intel Core i7-14700KF workstation with 64~GB RAM and an NVIDIA GeForce RTX 4080~SUPER GPU (16~GB), using Python~3.14 with PyTorch~2.15 and CUDA~13.5. The Lean~4 proof was compiled with \texttt{leanprover/lean4:v4.35.0-rc3} and Mathlib pinned at commit \texttt{c20717e}.
+
+This interval resamples origins within a fixed series and fixed model runs. It does not make the five seeds independent time series, nor the five markets a random sample of forecasting domains. MSE differences are reported in the original normalized-target units. Relative differences divide by the corresponding LEAR MSE only after computing the within-market paired comparison.
+
+Effective expert count is $1/\sum_iw_i^2$. A value near one indicates near-hard selection even if all weights are strictly positive. Leader switching is measured after warmup as the fraction of adjacent origins whose maximum-weight expert changes. Persistence agreement is the fraction of origins where the Fixed Share leader equals the last realized winner. These are mechanism descriptors, not independent accuracy endpoints.
+
+\clearpage
+\onecolumn
+\section{Complete Results}
+\input{si_tables_v2}
+\clearpage
+\twocolumn
+
+\section{Negative Results and Claims Removed From the Earlier Version}
+The following earlier claims are not carried forward as established conclusions:
+\begin{enumerate}[leftmargin=1.6em]
+\item A general spectral-operator decomposition for nonlinear, nonstationary forecasters. The previous assumptions did not justify the broad statement.
+\item A general condition-number improvement theorem under the earlier insufficient assumptions.
+\item An amplitude-balanced gating-optimality proposition. The earlier controlled experiment falsified its stated operational form.
+\item A claim that static attribution predicts randomized intervention effects. The earlier grafting analysis did not support this conjecture.
+\item A claim that online aggregation necessarily improves static routing. The corrected protocol tests this rather than assuming it.
+\item Any deployment interpretation of online metrics computed with the 23-hour look-ahead error.
+\end{enumerate}
+
+Removing a claim from the narrative does not remove its experimental record. The prior-version files remain archived for audit. The new manuscript narrows its theoretical object to the verified static-comparator inequality and its empirical object to aggregation under frozen experts.
+
+\section{Cross-Domain Design and Adaptation Diagnostic}
+\subsection{Series, Windows, and Protocols}
+The three additional series are ETTm1 (column \texttt{OT}, 15-minute sampling, seasonal period 96), Weather (column \texttt{T (degC)}, 10-minute sampling, period 144), and Traffic (column \texttt{OT}, hourly sampling, period 24). Each target is univariate. Context length is $L=168$ observations and horizon $H=24$; the chronological split is 60/10/30 and standardization uses training-segment moments only. Windows are indexed by origin and built inside each segment. The block-aligned protocol uses test and validation strides of 24 origins with feedback delay one; the dense-delayed protocol uses stride one with delay 24. Every selection below uses validation origins with the same stride and delay as the test protocol. Moving-block intervals for the cross-domain comparisons use block lengths of seven block-aligned origins or 168 dense origins and 10{,}000 draws, following the same paired-seed construction as the price experiments.
+
+\subsection{Pool, Router, and Search Grids}
+Seven experts are fitted per series and seed: last value; seasonal naive using the value one period earlier; ridge autoregression on the 168-lag window with penalty in $\{0.1,1,10\}$ selected on validation MSE; 15-nearest-neighbour regression with distance weights on the last 48 lags; random forest (100 trees, depth 14, minimum leaf 4, one third of features); extremely randomized trees (120 trees, depth 16, minimum leaf 3, half of the features); and a two-layer MLP with 64 and 32 hidden units, Adam, batch size 256, and internal early stopping. Forest and MLP fits receive the seed; the four deterministic experts do not. The router keeps the five window statistics defined earlier and fits one histogram gradient-boosting regressor per expert with the same settings as in the price experiments. Search grids are: static Top-$K$ $K\in\{1,2,3,5,7\}$; Hedge and Fixed Share $\eta\in\{0.1,1,10,100\}$ with share $0$ for Hedge and $\{0.01,0.1\}$ for Fixed Share; fixed-$K$ router $K=3$, $\tau=1$, $\lambda\in\{0,0.5,1,2\}$; anchored router $\lambda\in\{0,0.5,1,2\}$, $K\in\{1,3,5\}$, $\tau\in\{0.5,1\}$, amplitude $\in\{0,0.5,1\}$, $\delta\in\{-0.5,0,0.5\}$; anchored online stage $\eta_b\in\{0,1,5,10,20\}$ and initial weight $\in\{0.25,0.5,0.75,1\}$. In all 30 series--protocol--seed configurations the anchored grid selects amplitude zero, so the static ASOR output equals the validation-selected anchor.
+
+\subsection{Linear Adaptation Diagnostic}
+A multi-output ridge regression is fitted to the same 168-lag windows, with training-window standardization, an appended bias column, and penalty in $\{0.1,1,10\}$ chosen on validation origins under the protocol stride. Online adaptation starts from the ridge solution and, whenever block $j=t-d$ becomes available at origin $t$, applies one projected gradient step
+\[
+W \leftarrow W-\frac{\eta_{\mathrm{s}}}{H}\,X_j^{\top}\!\left(X_jW-Y_j\right),
+\]
+with learning rate $\eta_{\mathrm{s}}\in\{10^{-5},10^{-4},10^{-3},10^{-2}\}$ selected on validation origins under the same delay. There is one pass over the test segment, no test label enters selection, and the procedure is deterministic. Table~\ref{tab:si-adaptation} reports the six fits. Validation selects the smallest rate on ETTm1 and Weather under both protocols; on Traffic it selects $10^{-2}$ and $10^{-3}$, and the test MSE falls by about 10\% under either feedback cadence.
+
+\begin{table}[h]
+\centering
+\caption{Ridge-backbone adaptation diagnostic. Frozen is the ridge solution without online steps; online applies one delayed gradient step per arrived block. MSE is in normalized-target units.}
+\label{tab:si-adaptation}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrr}
+\toprule
+Series & Protocol & $\alpha$ & $\eta_{\mathrm{s}}$ & Frozen & Online \\
+\midrule
+ETTm1 & Block-aligned & 10 & $10^{-5}$ & 0.01367 & 0.01364 \\
+ETTm1 & Dense-delayed & 1 & $10^{-5}$ & 0.01486 & 0.01478 \\
+Weather & Block-aligned & 10 & $10^{-5}$ & 0.02104 & 0.02104 \\
+Weather & Dense-delayed & 1 & $10^{-5}$ & 0.02132 & 0.02132 \\
+Traffic & Block-aligned & 10 & $10^{-2}$ & 0.13442 & 0.12141 \\
+Traffic & Dense-delayed & 10 & $10^{-3}$ & 0.13622 & 0.11902 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Reproduction Map}
+The primary implementation files are:
+\begin{itemize}[leftmargin=1.4em]
+\item \texttt{experiments/CAUSAL\_PROTOCOL.md}: frozen timing and analysis rules.
+\item \texttt{experiments/run\_causal\_protocols.py}: shared static pass and both causal protocols.
+\item \texttt{experiments/fusion\_baselines.py}: delayed aggregation and persistence.
+\item \texttt{experiments/run\_anchor\_router\_v3.py}: conditional router and anchored two-expert update.
+\item \texttt{experiments/test\_causal\_aggregation\_v2.py}: current/future-label, delay, and $d=1$ equivalence tests.
+\item \texttt{experiments/analyze\_causal\_protocols.py}: completeness checks, intervals, and diagnostics.
+\item \texttt{experiments/manuscript\_numbers\_v2.py}: tables and numeric text assembled from the validated result files.
+\item \texttt{experiments/cross\_domain\_timing.py}: non-price replication on ETTm1, Weather, and Traffic.
+\item \texttt{experiments/adaptation\_diagnostic.py}: ridge-backbone parameter-adaptation diagnostic.
+\item \texttt{experiments/plot\_figures.py}: all five figures and their source-data tables.
+\item \texttt{proofs/AnchoredRegret.lean}: formal statement and proof.
+\item \texttt{proofs/AnchoredRegret\_Audit.lean}: axiom-audit declarations.
+\end{itemize}
+
+All figure source data are included alongside the plotting script; the validation logs and configuration records are stored with the result files. The supplied package reproduces every table and figure from the frozen result files without refitting any model. The complete package, including the Lean~4 development, is archived at \url{https://github.com/mmcqinyong-github/STOG-v2/tree/main/tnnls}; the Lean~4 sources are also kept at \url{https://github.com/mmcqinyong-github/STOG-lean4-v2}.
+
+\end{document}

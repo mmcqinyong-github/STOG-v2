@@ -1,0 +1,6 @@
+# Global defaults
+seed_list: [2021, 42, 3407]
+device: cuda
+dtype: float32
+log_dir: ./logs
+results_dir: ./results
